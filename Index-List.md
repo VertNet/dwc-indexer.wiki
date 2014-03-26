@@ -10,8 +10,9 @@
 * 11:26 12761579749L
 * 11:48 13646012508L
 * 12:59 15612212751L
+* 14:20 19762280254L (quota errors started)
 
-Comments: First attempt to load resulted in quota overrun at 100% capacity of the 10G originally granted. Quota increased to 250G, but loading still had quota overrun for a couple of days. Once records could be loaded again without quota overrun, cleaned the 3.03M records. Redesigned index, then started loading again 25 Mar 2014 with largest data sets first.
+Comments: First attempt to load resulted in quota overrun at 100% capacity of the 10G originally granted. Quota increased to 250G, but loading still had quota overrun for a couple of days. Once records could be loaded again without quota overrun, cleaned the 3.03M records. Redesigned index, then started loading again 25 Mar 2014 with largest data sets first. Loaded somewhere in the neighborhood of 3M records before emitting quota errors again.
 
 ### Namespace: index-2014-02-11a
 * Name: dwc
