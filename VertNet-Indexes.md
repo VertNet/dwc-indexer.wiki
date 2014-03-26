@@ -1,11 +1,11 @@
 ### Namespace: index-2014-03-12
-Name: dwc
-Date: 2014-03-26 11:26
-Storage usage:   11639596921 (while loading 11:00 26 Mar 2014) 
-Storage limit:  268435456000
-Original limit:  10737418240
-Usage:
-Status: responsive
+* Name: dwc
+* Date: 2014-03-26 11:26
+* Storage usage:   11639596921 (while loading 11:00 26 Mar 2014) 
+* Storage limit:  268435456000
+* Original limit:  10737418240
+* Usage:
+* Status: responsive
 Comments: First attempt to load resulted in quota overrun at 100% capacity of the 10G
           originally granted. Quota increased to 250G, but loading still had quota 
           overrun for a couple of days. Once records could be loaded again without quota 
@@ -15,13 +15,13 @@ Comments: First attempt to load resulted in quota overrun at 100% capacity of th
           11:26 12761579749L
 
 ### Namespace: index-2014-02-11a
-Name: dwc
-Date: 2014-03-26 11:26
-Storage usage:        107118 (17 records)
-Storage limit:  268435456000
-Original limit:  10737418240
-Usage: 0%
-Status: responsive
+* Name: dwc
+* Date: 2014-03-26 11:26
+* Storage usage:        107118
+* Storage limit:  268435456000
+* Original limit:  10737418240
+* Usage: 0% (17 records)
+* Status: responsive
 Comments: Was originally a 10G index. Quota increased by Google. Was index-cleaned, then records loaded for
           testing and found responsive.
 
