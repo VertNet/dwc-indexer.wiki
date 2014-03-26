@@ -1,5 +1,7 @@
-VertNet Portal https://github.com/VertNet/webapp/wiki
+### VertNet Portal 
+https://github.com/VertNet/webapp/wiki
 
+### Indexing
 Index Workflow: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow 
 
 Index List: https://github.com/VertNet/dwc-indexer/wiki/Index-List
