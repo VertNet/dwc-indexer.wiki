@@ -34,6 +34,8 @@ Comments: Was originally a 10G index. Quota increased by Google. Was index-clean
 * Original limit: 268435456000
 * Status: responsive
 
+Comments: At 2014-03-26 15:39:02.603, started http://indexer.vertnet-portal.appspot.com/index-clean?index_name=dwc&namespace=index-2014-02-11 to clean out the index for re-use since index-2014-03-12 failed with quota errors at around 3M records again.
+
 ### Namespace: index-2014-02-06
 * Name: dwc
 * Date: 2014-03-26 11:26
