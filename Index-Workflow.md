@@ -81,7 +81,9 @@ The indexing task can be optimized by setting the shard_count equal to the numbe
 
 Multiple indexing jobs can be run simultaneously, but more jobs increase the risk of a search.indexDocument() quota limit of 15k documents per minute. If a quota limit is reached, the Dashboard Logs for the indexer version of the vertnet-portal application will show an error such as 
 
+```bash
 Put #0 failed for doc ucmp/v/4492 (The API call search.IndexDocument() required more quota than is available.)
+```
 
 In practice, it seems to work pretty well to run on big job in parallel with a series of little jobs if more than one resource needs to be loaded.
 
