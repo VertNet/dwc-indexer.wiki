@@ -77,7 +77,13 @@ A specific resource can be indexed by adding the path to the harvested folder fo
 
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?gcs_path=vertnet-harvesting/data/2014-02-06/utep_verts-6b4327e6-42d0-436a-b0e0-e81fddc60c73/*&shard_count=6&namespace=[example:index-2014-02-06]&index_name=dwc
 
-The indexing task can be optimized by setting the shard_count equal to the number of folders within the given resource folder. This will assign a shard per file. You may not get as many shards as you request. Not yet sure why that is. If you do have one shard per file (where all but the last file have 10000 records in them), the job will usually finish within about 20 minutes.
+The indexing task can be optimized by setting the shard_count equal to the number of folders within the given resource folder. This will assign a shard per file. You may not get as many shards as you request. Not yet sure why that is. If you do have one shard per file (where all but the last file have 10000 records in them), the time required to finish a job depends on how many shards are actually allocated, how intensive the indexing task is, and load on App Engine. Jobs that do not get enough shards will take twice as long to process. The largest resources (MCZ, AMNH Birds) can take 5 hours to index, while single shard jobs will usually finish within about 10 minutes.
+
+Multiple indexing jobs can be run simultaneously, but more jobs increase the risk of a search.indexDocument() quota limit of 15k documents per minute. If a quota limit is reached, the Dashboard Logs for the indexer version of the vertnet-portal application will show an error such as 
+
+Put #0 failed for doc ucmp/v/4492 (The API call search.IndexDocument() required more quota than is available.)
+
+In practice, it seems to work pretty well to run on big job in parallel with a series of little jobs if more than one resource needs to be loaded.
 
 ### Monitoring the index job
 The following URL will show the status of the mapreduce tasks for the indexer application:
