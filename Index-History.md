@@ -550,11 +550,12 @@ Put #0 failed for doc rom/birds/57706 (one or more put document operations faile
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1578383046231508E3A33
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-03-27/dmnh_birds-16b068a3-0e64-402a-9695-9bc7cefecd3d/*&shard_count=10
 
-*ROM Non-Passerine Birds: shards: 7 shard_count: 7 mapper-calls: 60470 (27.6/sec avg.) Elapsed time: 00:36:31
++ROM Non-Passerine Birds: shards: 7 shard_count: 7 mapper-calls: 60470 (27.6/sec avg.) Elapsed time: 00:36:31
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=157838289863263340AAF
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-03-27/birdsnonpass-a19ac3e6-a267-4dbb-aef6-06b9ee5d38cf/*&shard_count=10
 
 ===========Harvest Problems=============
+
 (fails harvest split)NMNH Herps: shards: shards: 57
 
 (fails harvest split)NMNH Mammals: shards: 59
