@@ -1,17 +1,18 @@
 ### Namespace: index-2014-03-12
 * Name: dwc
 * Date: 2014-03-26 11:26
-* Storage usage:   11639596921 (while loading 11:00 26 Mar 2014) 
+* Storage usage:   11639596921
 * Storage limit:  268435456000
 * Original limit:  10737418240
 * Usage:
 * Status: responsive
-* 11:00 11639596921L 
+* 11:00 11639596921L (while loading 26 Mar 2014)
 * 11:26 12761579749L
 * 11:48 13646012508L
 * 12:59 15612212751L
-* 14:20 19762280254L (quota errors started)
+* 14:20 19762280254L (document put rate quota errors)
 * 15:26 21527682718L (still increasing, but indexing has failed)
+* 13:56 45579236910L (nearing the end of loading index with 12M records from 2014-03-12, 2014-03-13, and 2014-03-27 harvests)
 
 Comments: First attempt to load resulted in quota overrun at 100% capacity of the 10G originally granted. Quota increased to 250G, but loading still had quota overrun for a couple of days. Once records could be loaded again without quota overrun, cleaned the 3038934 records. Redesigned index, then started loading again 25 Mar 2014 with largest data sets first. Loaded somewhere in the neighborhood of 3M records before emitting quota errors again, but these where errors based on the document inserts per minute, not the storage_quota for the index. Continued to load the index more conservatively, with no more than a coule of indexer jobs running simultaneously.
 
