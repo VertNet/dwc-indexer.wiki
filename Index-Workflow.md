@@ -202,6 +202,9 @@ http://localhost:8080/index-delete-resource?resource=charles-r-conner-museum/crc
 
 Stop the dwc-indexer app using CTRL-C in the dev_appserver terminal window.
 
+### Test Portal Locally
+In the development environment, the index namespace in appengine_config.py should be dwcns by default. Should be no reason to change anything there.
+
 To use the newly created index in a portal running locally, either clone the webapp repository or check out the latest:
 
 ```bash
@@ -210,7 +213,7 @@ git checkout master
 git pull origin master
 ```
 
-Run the portal locally:
+With the indexer stopped, run the portal locally from the webapp directory:
 
 ```bash
 dev_appserver.py --storage_path=../dwc-indexer/storage ./app-dev.yaml
