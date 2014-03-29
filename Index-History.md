@@ -567,10 +567,12 @@ Put #0 failed for doc rom/birds/29-9-9-27 (Transient error, please try again.)
 Put #0 failed for doc rom/birds/34-8-21-6 (one or more put document operations failed: Failed to complete request in 9995ms)
 
 ===========Harvest Problems=============
+(presumably fails harvest - used harvest from 2014-02-13)OSUM Fish: shards: 10 shard_count: 10 mapper-calls: 93515 (47.74/sec avg.) Elapsed time: 00:32:39
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15783756990157FCA789F
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-03-13/osum-fish-818adff4-0246-4098-8891-dad7ff99aef2/*&shard_count=20
 
-(fails harvest split)NMNH Herps: shards: shards: 57
-
-(fails harvest split)NMNH Mammals: shards: 59
+(presumably fails harvest)OSUM Reptiles: shards: 1 shard_count: 1 mapper-calls: 2387 (6.72/sec avg.) Elapsed time: 00:05:55
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-03-13/osum-reptiles-01a64b13-4abd-4254-a00a-aa5c63320935/*&shard_count=1
 
 (fails harvest)SNOMNH Mammals: shards: 7 shard_count: 7 mapper-calls: 63769 (28.53/sec avg.) Elapsed time: 00:37:15 
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-03-12/mammals-6e281dd8-8e79-4532-9291-0b5f16837a58/*&shard_count=10
@@ -578,17 +580,17 @@ http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03
 (fails harvest)SNOMNH Tissue: shards: 2 shard_count: 2 mapper-calls: 11658 (11.36/sec avg.) Elapsed time: 00:17:06
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-03-12/tissue-5ce45f90-b653-4703-83d9-fe74b051e87b/*&shard_count=10
 
-(fails harvest)ZMUC Amphibians:
-(fails harvest)ZMUC Aves Tanza:
-
 (fails harvest)OSUM Amphibians: shards: 1 shard_count: 1 mapper-calls: 4972 (5.88/sec avg.) Elapsed time: 00:14:05
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-03-13/osum-amphibians-b6629d57-43bb-4bd0-80b2-e3d82720272e/*&shard_count=1
-
-(presumably fails harvest)OSUM Fish: shards: 10 shard_count: 10 mapper-calls: 93515 (47.74/sec avg.) Elapsed time: 00:32:39
-http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-03-13/osum-fish-818adff4-0246-4098-8891-dad7ff99aef2/*&shard_count=20
 
 (fails harvest)OSUM Mammals: shards: 1 shard_count: 1 mapper-calls: 6470 (6.22/sec avg.) Elapsed time: 00:17:21
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-03-13/osum-mammals-a3b98c2b-54c9-4737-ba2e-24d6623b6093/*&shard_count=1
 
-(presumably fails harvest)OSUM Reptiles: shards: 1 shard_count: 1 mapper-calls: 2387 (6.72/sec avg.) Elapsed time: 00:05:55
-http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-03-13/osum-reptiles-01a64b13-4abd-4254-a00a-aa5c63320935/*&shard_count=1
+(fails harvest split)NMNH Herps: shards: shards: 57
+
+(fails harvest split)NMNH Mammals: shards: 59
+
+(fails harvest)ZMUC Amphibians:
+
+(fails harvest)ZMUC Aves Tanza:
+
