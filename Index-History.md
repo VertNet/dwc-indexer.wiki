@@ -590,6 +590,8 @@ http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15783753
 
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-03-13/osum-mammals-a3b98c2b-54c9-4737-ba2e-24d6623b6093/*&shard_count=1
 
+Put #0 failed for doc osum/mammals/osum-mammals-1766 (Transient error, please try again.)
+
 (fails harvest - used harvest from 2014-02-12)SNOMNH Mammals: shards: 7 shard_count: 7 mapper-calls: 63769 (28.53/sec avg.) Elapsed time: 00:37:15
 
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-03-12/mammals-6e281dd8-8e79-4532-9291-0b5f16837a58/*&shard_count=10
