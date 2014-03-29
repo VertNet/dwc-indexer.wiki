@@ -567,6 +567,7 @@ Put #0 failed for doc rom/birds/29-9-9-27 (Transient error, please try again.)
 Put #0 failed for doc rom/birds/34-8-21-6 (one or more put document operations failed: Failed to complete request in 9995ms)
 
 ===========Harvest Problems=============
+
 (presumably fails harvest - used harvest from 2014-02-13)OSUM Fish: shards: 10 shard_count: 10 mapper-calls: 93515 (47.74/sec avg.) Elapsed time: 00:32:39
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15783756990157FCA789F
 
@@ -579,9 +580,13 @@ http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03
 
 (fails harvest - used harvest from 2014-02-13)OSUM Amphibians: shards: 1 shard_count: 1 mapper-calls: 4972 (5.88/sec avg.) Elapsed time: 00:14:05
 
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1578375402101D9D9B765
+
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-03-13/osum-amphibians-b6629d57-43bb-4bd0-80b2-e3d82720272e/*&shard_count=1
 
 (fails harvest - used harvest from 2014-02-13)OSUM Mammals: shards: 1 shard_count: 1 mapper-calls: 6470 (6.22/sec avg.) Elapsed time: 00:17:21
+
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1578375399223F7D53678
 
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-03-13/osum-mammals-a3b98c2b-54c9-4737-ba2e-24d6623b6093/*&shard_count=1
 
