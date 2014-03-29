@@ -545,14 +545,26 @@ http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15783830
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-03-27/birdspass-f3ea8a50-5fd0-4cc5-b705-f05848a62160/*&shard_count=20
 Put #0 failed for doc rom/birds/137545 (one or more put document operations failed: Failed to complete request in 9956ms)
 Put #0 failed for doc rom/birds/57706 (one or more put document operations failed: Failed to put document rom/birds/57706 due within deadline)
+Put #0 failed for doc rom/birds/86790 (Transient error, please try again.)
+Put #0 failed for doc rom/birds/132852 (Transient error, please try again.)
+Put #0 failed for doc rom/birds/141198 (Transient error, please try again.)
+Put #0 failed for doc rom/birds/141184 (Transient error, please try again.)
+Failed to index: rom/birds/76510
+Put #0 failed for doc rom/birds/66556 (Transient error, please try again.)
+Put #0 failed for doc rom/birds/502422 (The API call search.IndexDocument() took too long to respond and was cancelled.)
+Put #0 failed for doc rom/birds/32549 (Transient error, please try again.)
+Failed to index: rom/birds/140540
 
 +DMNH Birds: shards: 9 shard_count: 9 mapper-calls: 82758 (41.71/sec avg.) Elapsed time: 00:33:04
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1578383046231508E3A33
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-03-27/dmnh_birds-16b068a3-0e64-402a-9695-9bc7cefecd3d/*&shard_count=10
 
-+ROM Non-Passerine Birds: shards: 7 shard_count: 7 mapper-calls: 60470 (27.6/sec avg.) Elapsed time: 00:36:31
+-ROM Non-Passerine Birds: shards: 7 shard_count: 7 mapper-calls: 60470 (27.6/sec avg.) Elapsed time: 00:36:31
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=157838289863263340AAF
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-03-27/birdsnonpass-a19ac3e6-a267-4dbb-aef6-06b9ee5d38cf/*&shard_count=10
+Put #0 failed for doc rom/birds/70-1-1-207 (Transient error, please try again.)
+Put #0 failed for doc rom/birds/29-9-9-27 (Transient error, please try again.)
+Put #0 failed for doc rom/birds/34-8-21-6 (one or more put document operations failed: Failed to complete request in 9995ms)
 
 ===========Harvest Problems=============
 
