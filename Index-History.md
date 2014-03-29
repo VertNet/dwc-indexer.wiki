@@ -592,13 +592,9 @@ http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03
 
 Put #0 failed for doc osum/mammals/osum-mammals-1766 (Transient error, please try again.)
 
-(fails harvest - used harvest from 2014-02-12)SNOMNH Mammals: shards: 7 shard_count: 7 mapper-calls: 63769 (28.53/sec avg.) Elapsed time: 00:37:15
+(fails harvest - used harvest from 2014-02-12)SNOMNH Mammals: shards: 
 
-http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-03-12/mammals-6e281dd8-8e79-4532-9291-0b5f16837a58/*&shard_count=10
-
-(fails harvest - used harvest from 2014-02-12)SNOMNH Tissue: shards: 2 shard_count: 2 mapper-calls: 11658 (11.36/sec avg.) Elapsed time: 00:17:06
-
-http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-03-12/tissue-5ce45f90-b653-4703-83d9-fe74b051e87b/*&shard_count=10
+(fails harvest - used harvest from 2014-02-12)SNOMNH Tissue: shards: 
 
 (fails harvest split)NMNH Herps: shards: shards: 57
 
