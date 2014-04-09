@@ -1,7 +1,7 @@
 # 2014-04-09
 
 NY-Amazonia: shards: 15 shard_count: 
-http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-04-09/ny-amazonia-cf8202ef-8248-4d52-9182-009f231d8811/*&shard_count=20
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace= index-2014-02-06t&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-04-09/ny-amazonia-cf8202ef-8248-4d52-9182-009f231d8811/*&shard_count=20
 
 +NYSM Birds: shards: 2 shard_count: 2 mapper-calls: 13968 (14.53/sec avg.) Elapsed time: 00:16:01
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=157828625215117BCFC74
