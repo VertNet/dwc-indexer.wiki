@@ -1,3 +1,9 @@
+# 2014-04-09
+
++NYSM Birds: shards: 2 shard_count: 2 mapper-calls:  (/sec avg.) Elapsed time:  
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-04-09/nysm_birds-e238351c-da82-4c04-964c-78289a3d555b/*&shard_count=10
+
 # 2014-03-25-27
 
 +AMNH Birds: shards: 84 shard_count: 84 mapper-calls: 833709 (56.65/sec avg.) Elapsed time: 04:05:16 
