@@ -1,3 +1,10 @@
+Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
+
+# 2014-04-11
++FMNH Herps: shards: 29 shard_count: 29 mapper-calls: 281176 (53.28/sec avg.) Elapsed time: 01:27:57
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-04-11//*&shard_count=30
+
 # 2014-04-10
 +MCZ Birds: shards: 74 shard_count: 74 mapper-calls: 731441 (93.22/sec avg.) Elapsed time: 02:10:46
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1578277798892DD9B0687
