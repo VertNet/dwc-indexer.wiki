@@ -1,11 +1,11 @@
 Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 
 # 2014-04-10
-NMNH Mammals: shards: 59
-
+NMNH Mammals: shards: 59 shard_count: 59 mapper-calls:  (/sec avg.) Elapsed time: ::
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1578269605382F1BC9A5E
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-04-10/nmnh_mammals-889448d3-64a3-418a-9656-4b3ac23c28e3/*&shard_count=60
 
-NMNH Herps: shards: shards: 57
+NMNH Herps: shards: shards: 57 shard_count: 57 mapper-calls: 565923 (100.02/sec avg.) Elapsed time: 01:34:18
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1578270260941B8B5074E
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-04-10/nmnh_herps-17754795-5638-4aca-a27e-cf635a5ec21e/*&shard_count=60
 
