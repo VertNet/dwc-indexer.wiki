@@ -1,8 +1,11 @@
 # 2014-04-10
++MCZ Birds: shards: 74 shard_count: 74 mapper-calls: 731441 (93.22/sec avg.) Elapsed time: 02:10:46
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1578277798892DD9B0687
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-04-10/mcz_subset_for_vertnet-80c36787-ef17-478c-b8d5-c1b6ed904f42/*&shard_count=80
 
 # 2014-04-09
-NY-Amazonia: shards: 15 shard_count: 
++NY-Amazonia: shards: 15 shard_count: mapper-calls: 148565 (79.96/sec avg.) Elapsed time: 00:30:58
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1578279253742DEAA2015
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace= index-2014-02-06t&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-04-09/ny-amazonia-cf8202ef-8248-4d52-9182-009f231d8811/*&shard_count=20
 
 +NYSM Birds: shards: 2 shard_count: 2 mapper-calls: 13968 (14.53/sec avg.) Elapsed time: 00:16:01
