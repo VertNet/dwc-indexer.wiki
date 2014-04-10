@@ -1,4 +1,5 @@
 Index History: https://github.com/VertNet/dwc-indexer/wiki/Index-History
+
 Harvest Workflow: https://github.com/VertNet/gulo/wiki/Harvest-Workflow
 
 # Harvest First
