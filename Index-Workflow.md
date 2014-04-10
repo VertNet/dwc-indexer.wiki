@@ -1,3 +1,5 @@
+Index history wiki page: https://github.com/VertNet/dwc-indexer/wiki/Index-History
+
 # Harvest First
 Indexing begins with data harvested (https://github.com/VertNet/webapp/wiki/Harvesting-Workflow) to Google Cloud Storage at:
 
