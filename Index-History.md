@@ -1,5 +1,11 @@
 Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 
+# 2014-04-12
+Deleted all records with resource=umzc/umzc-vertebrate-collections
++UMZC Vertebrates: shards: 7 shard_count: 7 mapper-calls: 65936 (43.99/sec avg.) Elapsed time: 00:24:59
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-04-12/umzc_vertebrates-fc623c56-bfc6-4760-9937-9f665ac64503/*&shard_count=10
+
 # 2014-04-10
 -NMNH Mammals: shards: 59 shard_count: 59 mapper-calls: 581549 (98.4/sec avg.) Elapsed time: 01:38:30
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1578269605382F1BC9A5E
