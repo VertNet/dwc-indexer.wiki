@@ -2,6 +2,10 @@ Index History: https://github.com/VertNet/dwc-indexer/wiki/Index-History
 
 Harvest Workflow: https://github.com/VertNet/gulo/wiki/Harvest-Workflow
 
+# Index Information
+To get information about an index using the Search API call serach.get_indexes(), for example, for the namespace 'index-2014-03-12':
+http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-03-12
+
 # Harvest First
 Indexing begins with data harvested (https://github.com/VertNet/webapp/wiki/Harvesting-Workflow) to Google Cloud Storage at:
 
