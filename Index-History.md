@@ -1,6 +1,10 @@
 Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 
 # 2014-04-15
++UMMZ Birds: shards: 21 shard_count:  mapper-calls: 209759 (87.55/sec avg.) Elapsed time: 00:39:56 
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1578229437004B7881472
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-04-15/ummz_birds-7855392c-ddd7-4370-a61f-7f6ecadbb410/*&shard_count=30
+
 +(Arctos)WNMU Mammals: shard_count: 1 mapper-calls: 6888 (10.85/sec avg.) Elapsed time: 00:10:35
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15782297412868A8C182C
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-03-27/wnmu_mamm-84c44fe8-3e8b-41fc-bf62-c38b26d31d1d/*&shard_count=1
