@@ -2,6 +2,8 @@ Index History: https://github.com/VertNet/dwc-indexer/wiki/Index-History
 
 Harvest Workflow: https://github.com/VertNet/gulo/wiki/Harvest-Workflow
 
+Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
+
 # Index Information
 To get information about an index using the Search API call search.get_indexes(), for example, for the namespace 'index-2014-03-12':
 
