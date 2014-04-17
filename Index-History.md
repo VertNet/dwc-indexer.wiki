@@ -1,5 +1,14 @@
 Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 
+# 2014-04-17
+NCSM Fishes: shards: 8 shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-04-17/ncsm_fishes-f8c87c57-c536-4ad6-a387-3ad044f8baee/*&shard_count=10
+
+NCSM Herps: shards: 5 shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-04-17/ncsm_herps-a7968edd-dede-464e-9380-1dca24d8935d/*&shard_count=10
+
 # 2014-04-15
 +UMMZ Birds: shards: 21 shard_count:  mapper-calls: 209759 (87.55/sec avg.) Elapsed time: 00:39:56 
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1578229437004B7881472
