@@ -1,5 +1,7 @@
 Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 
+Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
+
 # 2014-04-17
 NCSM Fishes: shards: 8 shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
 
