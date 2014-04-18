@@ -3,12 +3,14 @@ Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
 # 2014-04-17
-NCSM Fishes: shards: 8 shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
-
+-NCSM Fishes: shards: 8 shard_count: 8 mapper-calls: 74357 (59.72/sec avg.) Elapsed time: 00:20:45
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=157820917761551C1AAE0
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-04-17/ncsm_fishes-f8c87c57-c536-4ad6-a387-3ad044f8baee/*&shard_count=10
+Put #0 failed for doc ncsm/ncsm-fishes/17230
+Put #0 failed for doc ncsm/ncsm-fishes/44914
 
-NCSM Herps: shards: 5 shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
-
++NCSM Herps: shards: 5 shard_count: 5 mapper-calls: 40893 (33.74/sec avg.) Elapsed time: 00:20:12
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1578209171583E95177BC
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-04-17/ncsm_herps-a7968edd-dede-464e-9380-1dca24d8935d/*&shard_count=10
 
 # 2014-04-15
