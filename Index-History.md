@@ -2,6 +2,11 @@ Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 
 Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
+# 2014-04-19
+KUBI Herps: shard_count: 34 mapper-calls: 334153 (54.83/sec avg.) Elapsed time: 01:41:34
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1578194496322539264A6
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-04-19/kubi_herps-64e82170-2c42-47d5-b5de-f219162db6de/*&shard_count=40
+
 # 2014-04-17
 -NCSM Fishes: shards: 8 shard_count: 8 mapper-calls: 74357 (59.72/sec avg.) Elapsed time: 00:20:45
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=157820917761551C1AAE0
