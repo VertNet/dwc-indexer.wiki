@@ -64,7 +64,7 @@ http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15782706
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-04-10/fmnh_herps-5f7ac50d-82b4-4c0f-baac-5e9c538bb568/*&shard_count=30
 Put #0 failed for doc fmnh/amphibiansandreptiles/225987 (Transient error, please try again.)
 
-+MCZ Birds: shards: 74 shard_count: 74 mapper-calls: 731441 (93.22/sec avg.) Elapsed time: 02:10:46
++MCZ Verts: shards: 74 shard_count: 74 mapper-calls: 731441 (93.22/sec avg.) Elapsed time: 02:10:46
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1578277798892DD9B0687
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-04-10/mcz_subset_for_vertnet-80c36787-ef17-478c-b8d5-c1b6ed904f42/*&shard_count=80
 
