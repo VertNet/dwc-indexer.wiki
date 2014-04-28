@@ -141,6 +141,9 @@ The URL to delete the resource from the index runs a task queue:
 
 http://indexer.vertnet-portal.appspot.com/index-delete-resource?resource=schmidt-museum-of-natural-history-emporia-state-university/schmidt-museum-of-natural-history-mammals&index_name=dwc&namespace=[example:index-2014-02-06]
 
+Deleting 3038934 records from an index took 195 minutes for an average rate of 15584 records per minute. Operations are theoretically capped at a rate of 15k per minute. Each record deletion is a Search API basic operation, which as of 2014-04-28 is billed at a rate of $0.10/10k operations (https://developers.google.com/appengine/docs/python/search/#Python_Search_API_quotas_and_pricing). Thus, deleting 100k records costs $1. There is currently no single operation to flush an entire index.
+22min/100000 records
+
 ## Using an index
 To set an application to use a particular index, edit appengine_config.py (https://github.com/VertNet/webapp/blob/master/appengine_config.py#L40) with the desired index name:
 
