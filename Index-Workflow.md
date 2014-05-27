@@ -10,7 +10,7 @@ To get information about an index using the Search API call search.get_indexes()
 http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-03-12
 
 # Harvest First
-Indexing begins with data harvested (https://github.com/VertNet/webapp/wiki/Harves-Workflow) to Google Cloud Storage at:
+Indexing begins with data harvested (https://github.com/VertNet/webapp/wiki/Harvest-Workflow) to Google Cloud Storage at:
 
 https://cloud.google.com/console/project/apps~vertnet-portal/storage/vertnet-harvesting/data/ 
 
