@@ -2,6 +2,23 @@ Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 
 Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
+# 2014-05-27
++NCSM Mammals: shards: 2 shard_count: 2 mapper-calls: 14753 (12.71/sec avg.) Elapsed time: 00:19:21
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15778713845733E01DC12
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-05-27/ncsm-mammals-4060a690-d66a-405a-aac9-37722d278850/*&shard_count=10
+
++NCSM Vert Paleo: shards: 3 shard_count: 3 mapper-calls: 27299 (22.43/sec avg.) Elapsed time: 00:20:17
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-05-27/ncsmvertpaleo-38d499ba-b58e-4631-b32b-5ef364d8f485/*&shard_count=10
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15778713610835EA6C994
+
++NCSM Fishes: shards: 8 shard_count: 8 mapper-calls: 74208 (71.22/sec avg.) Elapsed time: 00:17:22
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=157787134873691EBE11C
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-05-27/ncsm_fishes-253a16c1-f0f8-4f56-a9db-a70f037a0329/*&shard_count=10
+
++NCSM Herps: shards: 5 shard_count: 5 mapper-calls: 41285 (40.76/sec avg.) Elapsed time: 00:16:53
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15778713369938C8E271B
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-05-27/ncsm_herps-6407af69-9ec0-4e3f-9163-5df27aed0582/*&shard_count=10
+
 # 2014-04-25
 +UAFMC Fish: shards: 1 shard_count: 1 mapper-calls: 5850 (12.45/sec avg.) Elapsed time: 00:07:50
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15781403243237CB9DD15
