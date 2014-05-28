@@ -3,6 +3,11 @@ Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
 # 2014-05-27
+-FMNH Herps: shards: 29 shard_count: 29 mapper-calls: 285048 (95.21/sec avg.) Elapsed time: 00:49:54
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15778633685495B20E531
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-05-27/fmnh_herps-9a14591f-e209-42ce-bb19-b945e2bbde8a/*&shard_count=30
+Put #0 failed for doc fmnh/amphibiansandreptiles/56195
+
 +ZMUC Amphibians: shards: 2 shard_count: 2 mapper-calls: 15835 (16.11/sec avg.) Elapsed time: 00:16:23
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=157787074549837D1FC16
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-05-27/amphibians-d6ab4fdf-9dbc-4e89-9fd8-d7381082ef3e/*&shard_count=10
