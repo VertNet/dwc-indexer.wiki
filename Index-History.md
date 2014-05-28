@@ -2,11 +2,17 @@ Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 
 Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
+# 2014-05-28
++NCSM Vert Paleo: shards: 3 shard_count: 3 mapper-calls: 27299 (31.97/sec avg.) Elapsed time: 00:14:14
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1577862415908AE847984
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-05-28/ncsmvertpaleo-8fe248cb-389a-4d54-9e9f-d8494545dfb2/*&shard_count=10
+
 # 2014-05-27
 -FMNH Herps: shards: 29 shard_count: 29 mapper-calls: 285048 (95.21/sec avg.) Elapsed time: 00:49:54
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15778633685495B20E531
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-05-27/fmnh_herps-9a14591f-e209-42ce-bb19-b945e2bbde8a/*&shard_count=30
 Put #0 failed for doc fmnh/amphibiansandreptiles/56195
+Put #0 failed for doc fmnh/amphibiansandreptiles/256634
 
 +ZMUC Amphibians: shards: 2 shard_count: 2 mapper-calls: 15835 (16.11/sec avg.) Elapsed time: 00:16:23
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=157787074549837D1FC16
