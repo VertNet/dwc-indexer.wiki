@@ -2,6 +2,11 @@ Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 
 Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
+# 2014-05-29
++LACM Vertebrates shards: 58 shard_count: 49 mapper-calls: (/sec avg.) Elapsed time: 
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1577852652921998FDC1E
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-05-29/lacm_verts-57724b52-7e52-4c49-bad8-e0f1d203ab10/*&shard_count=60
+
 # 2014-05-28
 +NCSM Vert Paleo: shards: 3 shard_count: 3 mapper-calls: 27299 (31.97/sec avg.) Elapsed time: 00:14:14
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1577862415908AE847984
