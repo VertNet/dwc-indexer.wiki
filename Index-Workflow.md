@@ -81,6 +81,12 @@ Password for gtuco.btuco:
 05:09 PM Uploading task queue entries.
 ```
 
+If you get errors such as the following, remember to remove the storage folder and all its contents before deploying:
+
+2014-06-11 13:13:43,590 ERROR appcfg.py:2154 Ignoring file 'storage/search_indexes': Too long (max 32000000 bytes, file is 134592540 bytes) 
+
+2014-06-11 13:13:43,656 ERROR appcfg.py:1679 Invalid character in filename: storage/blobs/dev~vertnet-portal/n/ncoded_gs_file:dm4taGFydmVzdC90Y3djX3ZlcnRzLmNzdg==
+
 ## Index all resources in a harvest
 To index everything in a given harvest directory, run:
 
