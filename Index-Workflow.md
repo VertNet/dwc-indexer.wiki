@@ -4,6 +4,11 @@ Harvest Workflow: https://github.com/VertNet/gulo/wiki/Harvest-Workflow
 
 Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
+# Costs
+The cost to index is roughly US$1 per 100k records.
+The cost to delete is exactly US$1 per 100k records.
+The baseline cost for App Engine for ~13M records is US$0.91 per day.
+
 # Index Information
 To get information about an index using the Search API call search.get_indexes(), for example, for the namespace 'index-2014-03-12':
 
