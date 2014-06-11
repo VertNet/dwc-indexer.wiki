@@ -2,6 +2,9 @@ Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 
 Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
+# 2014-06-11
+http://indexer.vertnet-portal.appspot.com/index-delete-resource?resource=nmnh/nmnh-amphibians-reptiles&index_name=dwc&namespace=index-2014-03-12
+
 # 2014-06-09
 -NMNH Mammals: shards: 59 shard_count: 59 mapper-calls: 577119 (96.82/sec avg.) Elapsed time: 01:39:21
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15777506069654A1A2E03
