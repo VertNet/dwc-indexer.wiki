@@ -11,11 +11,11 @@ http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15777327404071EFFB63E
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-06-12/tissue-8ef6d541-5126-4005-b2e9-7e9d9b7f04b2/*&shard_count=10
 
-+CRCM Verts: shards: 3 shard_count: 3 mapper-calls: 29458 (8.79/sec avg.) Elapsed time: 00:55:52
++CRCM Verts: shards: 3 shard_count: 3 mapper-calls: 29458 (34.25/sec avg.) Elapsed time: 00:14:20
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1577732642922FB0C9D63
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-06-12/crcm_verts-c814d6e0-95e8-444f-be3c-37cdd7b93bdd/*&shard_count=10
 
-+TTU Mammals: shards: 12 shard_count: 12 mapper-calls:  (/sec avg.) Elapsed time: 
++TTU Mammals: shards: 12 shard_count: 12 mapper-calls: 114038 (81.92/sec avg.) Elapsed time: 00:23:12
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=157773260943000573F82
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-06-12/ttu_mammals-62bb65d1-2729-46e0-aa06-5e6b23c2f151/*&shard_count=20
 
