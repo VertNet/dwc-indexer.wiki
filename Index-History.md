@@ -2,8 +2,26 @@ Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 
 Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
+# 2014-06-12
++SNOMNH Mammals: shards: 7 shard_count: 7 mapper-calls: 64529 (59.53/sec avg.) Elapsed time: 00:18:04
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1577732779283E9282AF1
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-06-12/mammals-6b11646b-fe67-4d11-b7ec-455ceee64f07/*&shard_count=10
+
++SNOMNH Tissues: shards: 2 shard_count: 2 mapper-calls: 11916 (12.02/sec avg.) Elapsed time: 00:16:31
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15777327404071EFFB63E
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-06-12/tissue-8ef6d541-5126-4005-b2e9-7e9d9b7f04b2/*&shard_count=10
+
++CRCM Verts: shards: 3 shard_count: 3 mapper-calls: 29458 (8.79/sec avg.) Elapsed time: 00:55:52
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1577732642922FB0C9D63
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-06-12/crcm_verts-c814d6e0-95e8-444f-be3c-37cdd7b93bdd/*&shard_count=10
+
++TTU Mammals: shards: 12 shard_count: 12 mapper-calls:  (/sec avg.) Elapsed time: 
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=157773260943000573F82
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-06-12/ttu_mammals-62bb65d1-2729-46e0-aa06-5e6b23c2f151/*&shard_count=20
+
 # 2014-06-11
 http://indexer.vertnet-portal.appspot.com/index-delete-resource?resource=nmnh/nmnh-amphibians-reptiles&index_name=dwc&namespace=index-2014-03-12
+unfinished
 
 # 2014-06-09
 -NMNH Mammals: shards: 59 shard_count: 59 mapper-calls: 577119 (96.82/sec avg.) Elapsed time: 01:39:21
