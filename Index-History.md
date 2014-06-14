@@ -2,6 +2,15 @@ Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 
 Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
+# 2014-06-13
++MSU Mammals, Birds, Paleo: shards: 6 shard_count: 6 mapper-calls: 51148 (46.97/sec avg.) Elapsed time: 00:18:09
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15777164551110C43041A
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-06-13/msu_mammals_birds_vertpaleo-4313f603-fdc6-4a13-9dc7-f7487382be61/*&shard_count=10
+
++MSUM Herps, Fish: shards: 3 shard_count: 3 mapper-calls: 26841 (25.59/sec avg.) Elapsed time: 00:17:29
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=157771641659590953388
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-06-13/msum_fish_herps-9d4984e4-bc4f-4f07-93ec-0b39ac042340/*&shard_count=10
+
 # 2014-06-12
 +SNOMNH Mammals: shards: 7 shard_count: 7 mapper-calls: 64529 (59.53/sec avg.) Elapsed time: 00:18:04
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1577732779283E9282AF1
