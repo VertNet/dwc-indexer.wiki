@@ -2,6 +2,19 @@ Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 
 Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
+# 2014-07-10
++UAFMC Fish: shards: 1 shard_count: 1 mapper-calls: 5850 (12.66/sec avg.) Elapsed time: 00:07:42
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15774880082725D8C13D1
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-07-10/uafmc_fish-39a55f33-b96b-43cd-9bc3-3e4905080781/*&shard_count=1
+
++UAFMC Herps: shards: 1 shard_count: 1 mapper-calls: 3207 (11.79/sec avg.) Elapsed time: 00:04:32
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15774880060670836E2F7
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-07-10/uafmc_herps-0b88d194-4df9-4bde-ae2e-0806cac5663f/*&shard_count=1
+
++UAFMC Mammals: shards: 1 shard_count: 1 mapper-calls: 3942 (12.13 sec avg.) Elapsed time: 00:05:25
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1577488004278F0012C00
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-07-10/uafmc_mammals-a92b495c-72c6-403e-991d-45471aa9f413/*&shard_count=1
+
 # 2014-06-13
 +MSU Mammals, Birds, Paleo: shards: 6 shard_count: 6 mapper-calls: 51148 (46.97/sec avg.) Elapsed time: 00:18:09
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15777164551110C43041A
