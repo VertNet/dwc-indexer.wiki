@@ -2,12 +2,11 @@ Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 
 Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
-# 2014-07-17
+# 2014-07-17 Implemented fossil flag in index.
 ROM Vertebrate Paleo Osteology: shards: 1 shard_count: 1 mapper-calls: 9061 (59.61/sec avg.) Elapsed time: 00:02:32 
-http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=157742285942536E6260E
-http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-03-27/vposteology-49344fb5-353c-4e9f-ab50-549090e12574/*&shard_count=1
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15774219944078C9EB1EFhttp://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-03-27/vposteology-49344fb5-353c-4e9f-ab50-549090e12574/*&shard_count=1
 
-# 2014-07-10
+# 2014-07-10 Implemented hashid in index.
 +UAFMC Fish: shards: 1 shard_count: 1 mapper-calls: 5850 (12.66/sec avg.) Elapsed time: 00:07:42
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15774880082725D8C13D1
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-07-10/uafmc_fish-39a55f33-b96b-43cd-9bc3-3e4905080781/*&shard_count=1
