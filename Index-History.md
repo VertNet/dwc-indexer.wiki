@@ -2,6 +2,19 @@ Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 
 Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
+# 2014-07-25
+OMNH Tissues: shards: 2 shard_count: 2 mapper-calls: 11916 (12.02/sec avg.) Elapsed time: 00:16:31
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1577354713505363CB744
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-07-25/tissue-8761f92e-a4dc-41bb-9921-c7456f6b51ee/*&shard_count=10
+
+UA Fish: shards: 10 shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=157735472503836E0ECAB
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-07-25/uaic_fish-5a1181d1-00d8-4b5b-9daa-3f6990f7aca6/*&shard_count=20
+
++UNR Mammals: shards: 1 shard_count: 1 mapper-calls: 414 (6.57/sec avg.) Elapsed time: 00:01:03
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=157735514804889734809
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-07-25/unr_mammals-de4756d1-5f4b-47e5-821d-09c04013e068/*&shard_count=1
+ 
 # 2014-07-17 Implemented fossil flag in index.
 ROM Vertebrate Paleo Osteology: shards: 1 shard_count: 1 mapper-calls: 9061 (59.61/sec avg.) Elapsed time: 00:02:32 
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15774219944078C9EB1EFhttp://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-03-27/vposteology-49344fb5-353c-4e9f-ab50-549090e12574/*&shard_count=1
