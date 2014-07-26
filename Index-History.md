@@ -3,15 +3,56 @@ Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
 # 2014-07-25
-USNM Mammals: shards: 59 shard_count: 59 mapper-calls: 577119 (96.82/sec avg.) Elapsed time: 01:39:21
-http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=157735444317532BB14E0
-http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-06-09/nmnh_mammals-5a85c378-0edf-4917-aca2-17437bd30d02/*&shard_count=60
+OMNH Fish: shards: 6 shard_count: 6 mapper-calls: 52982 (26.54/sec avg.) Elapsed time: 00:33:16
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15773487823563634022A
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-07-25/fish-bc8732fa-3865-4c8b-9587-84610bc41751/*&shard_count=10
 
-OMNH Mammals: shards: 7 shard_count: 7 mapper-calls: 64529 (59.53/sec avg.) Elapsed time: 
-http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15773544649611D02C2E3
+USNM Fishes: shards: 38 shard_count: 38 mapper-calls: 371646 (90.47/sec avg.) Elapsed time: 01:08:28 
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15773488054363B0B9B20
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-06-09/nmnh_fishes-346bf741-83fa-4ca7-a156-0691620bbc23/*&shard_count=40
+
+-GSU Herps: shards: 3 shard_count: 3 mapper-calls: 24855 (20.52/sec avg.) Elapsed time: 00:20:11
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1577352119128BE9A151F
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-07-25/gsu_herps-9cad2ac9-80b2-459f-a46c-0b2ade32b07b/*&shard_count=10
+Put #0 failed for doc gsu/gsu-herp/23116
+
+-USNM Herps: shards: shards: 57 shard_count: 57 mapper-calls: 565901 (97.22/sec avg.) Elapsed time: 01:37:01
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1577352309791CCA36E84
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-06-09/nmnh_herps-578aa3fe-382d-43f6-b78f-69281f4a6843/*&shard_count=60
+Failed to index: usnm/amphibians&reptiles/424312-6457428
+
++OMNH Mammals: shards: 7 shard_count: 7 mapper-calls: 64636 (50.58/sec avg.) Elapsed time: 00:21:18
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15773523264173030F960
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-07-25/mammals-29b0bbac-9022-4cd2-82af-a937a62fc5ae/*&shard_count=10
 
-OMNH Reptiles: shards: 3
++NCSM Birds: shards: 3 shard_count: 3 mapper-calls: 21091 (17.36/sec avg.) Elapsed time: 00:20:15
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1577352522910BB50FEFF
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-07-25/ncsm_birds-8cf13b94-96c4-456e-a475-ab1ace61b4ad/*&shard_count=10
+
++OMNH Nests: shards: 1 shard_count: 1 mapper-calls: 483 (7.92/sec avg.) Elapsed time: 00:01:01
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1577352585610F69047FE
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-07-25/nest-3d1d6dc9-b52f-4571-abe0-28f81c37af84/*&shard_count=1
+
++USNM Vert Paleo: shards: 13 shard_count: 13 mapper-calls: 128948 (85.23/sec avg.) Elapsed time: 00:25:13
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1577352652149DEF3ED53
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-06-09/nmnh_vert_paleo-c92d8b25-31d0-4251-ba84-efde80424f49/*&shard_count=20
+
+-USNM Mammals: shards: 59 shard_count: 59 mapper-calls: 577119 (95.69/sec avg.) Elapsed time: 01:40:31
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=157735444317532BB14E0
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-06-09/nmnh_mammals-5a85c378-0edf-4917-aca2-17437bd30d02/*&shard_count=60
+Put #0 failed for doc usnm/mammals/347153-7528306 (The API call search.IndexDocument() took too long to respond and was cancelled.)
+Put #0 failed for doc usnm/mammals/282068-7528310
+Put #0 failed for doc usnm/mammals/523098-7394571
+Put #0 failed for doc usnm/mammals/80478-7122958
+Failed to index: usnm/mammals/80478-7122958
+Failed to index: usnm/mammals/310164-7475419
+Put #0 failed for doc usnm/mammals/142096-7088151
+-OMNH Mammals: shards: 7 shard_count: 7 mapper-calls: 64636 (45.55/sec avg.) Elapsed time: 00:23:39
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15773544649611D02C2E3
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-07-25/mammals-29b0bbac-9022-4cd2-82af-a937a62fc5ae/*&shard_count=10
+Put #0 failed for doc omnh/mammals/46040
+
++OMNH Reptiles: shards: 3 shard_count: 3 mapper-calls: 28196 (20.84/sec avg.) Elapsed time: 00:22:33
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1577354487041646F1112
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-07-25-13/reptile-3a64b55a-3162-4922-b2a0-724b1b8eac27/*&shard_count=10
 
