@@ -5,6 +5,18 @@ Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 More recent indexing captured in CartoDB index_history table at https://vertnet.cartodb.com/tables/index_history/table.
 
 # 2014-07-26
+LACM Vertebrates shards: 58 shard_count: 49 mapper-calls: 572322 (57.92/sec avg.) Elapsed time: 02:44:42
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1577345672808420A3A5C
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-07-26/lacm_verts-7ab1d286-1199-4603-b05c-91b4dd70251d/*&shard_count=60
+
++MSU Mammals, Birds, Paleo: shards: 6 shard_count: 6 mapper-calls: 51148 (51/sec avg.) Elapsed time: 00:16:43
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1577345765496E6581903
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-07-26/msu_mammals_birds_vertpaleo-e573a39f-4b31-41b7-a677-a3d7d51da64e/*&shard_count=10
+
++UTEP Verts: shards: 6 shard_count: 6 mapper-calls: 54098 (42.9/sec avg.) Elapsed time: 00:21:01
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1577345889677A0B31DAB
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-03-12/utep_verts-6e8420b6-61aa-4274-a253-3ca1994af5cf/*&shard_count=10
+
 +(Arctos)UAM ES: shard_count: 4 mapper-calls: 32254 (32.16/sec avg.) Elapsed time: 00:16:43
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=157734755510340F53D6E
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-03-27/uam_es-bcb8b584-a4f7-4bab-9998-82cdb5eb6593/*&shard_count=10
