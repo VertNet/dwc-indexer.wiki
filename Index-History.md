@@ -1,8 +1,8 @@
+More recent indexing information is captured in the CartoDB index_history table at https://vertnet.cartodb.com/tables/index_history/table.
+
 Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 
 Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
-
-More recent indexing captured in CartoDB index_history table at https://vertnet.cartodb.com/tables/index_history/table.
 
 # 2014-07-26
 LACM Vertebrates shards: 58 shard_count: 49 mapper-calls: 572322 (57.92/sec avg.) Elapsed time: 02:44:42
