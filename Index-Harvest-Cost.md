@@ -5,13 +5,13 @@ Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 This page shows costs for indexing and harvesting sessions.
 
 ### 2014-10-01
-CM Birds n=206170
-CM Herps n=168702
-UMMZ Mammals n=128007
-UMMZ Birds n=209996
-DMNH Birds n=76365
-Total resources: 5
-
-Total records: 789240
-Total harvest cost: $0.71
-Total index cost: $0.85
+CM Birds n=206170<br>
+CM Herps n=168702<br>
+UMMZ Mammals n=128007<br>
+UMMZ Birds n=209996<br>
+DMNH Birds n=76365<br>
+<br>
+Total resources: 5<br>
+Total records: 789240<br>
+Total harvest cost: $0.71<br>
+Total index cost: $0.85<br>
