@@ -1,4 +1,3 @@
-
 More recent indexing information is captured in the CartoDB index_history table at https://vertnet.cartodb.com/tables/index_history/table.
 
 Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
@@ -9,6 +8,10 @@ Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 AUM Fish shards:  shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
 
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-10-10/aum_fish-c3d567a4-0370-45fc-b545-09a9b757d126/*&shard_count=10
+
+OSUM Birds: shards: 3 shard_count: 3  mapper-calls:  (/sec avg.) Elapsed time:
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-10-10/osum-birds-ee522a69-b52b-4f2a-ba94-e79b140ea115/*&shard_count=10
 
 # 2014-07-26
 LACM Vertebrates shards: 58 shard_count: 49 mapper-calls: 572322 (57.92/sec avg.) Elapsed time: 02:44:42
