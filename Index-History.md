@@ -4,7 +4,7 @@ Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 
 Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
-# 2014-07-26
+# 2014-10-10
 AUM Fish shards:  shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
 
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-10-10/aum_fish-c3d567a4-0370-45fc-b545-09a9b757d126/*&shard_count=10
