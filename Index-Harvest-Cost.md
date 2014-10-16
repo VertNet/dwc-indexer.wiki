@@ -10,7 +10,7 @@ UNR Herps n=<br>
 <br>
 Total resources: 3<br>
 Total records: <br>
-Harvest cost: start $1.95 end $<br>
+Harvest cost: start $1.98 end $<br>
 Index cost: start $ end $<br>
 Total harvest cost:  $<br>
 Total index cost: $<br>
