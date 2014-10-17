@@ -5,6 +5,11 @@ Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
 # 2014-10-10
+Harvest Test shards:  shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-10-17/harvesttest-2f5fd8d1-f9a9-462b-9b8c-de909f34df90/*&shard_count=10
+
+# 2014-10-10
 AUM Fish shards:  shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
 
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-10-10/aum_fish-c3d567a4-0370-45fc-b545-09a9b757d126/*&shard_count=10
@@ -572,7 +577,7 @@ http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03
 
 -KUBI Ornithology: shard_count: 12 mapper-calls: 111539 (43.08/sec avg.) Elapsed time: 00:43:09
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15783915630595090C7CA
-http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-03-12/kubi_ornithology-418b475a-3d26-4939-80d9-a8ca60df82c4/*&shard_count=12
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-03-12/kubi_ornithology-418b475a-3d26-4939-80d9-a8ca60df82c4/*&shard_count=20
 Put #0 failed for doc ku/birds/39192 (The API call search.IndexDocument() took too long to respond and was cancelled.)
 Put #0 failed for doc ku/birds/79339 (Transient error, please try again.)
 
