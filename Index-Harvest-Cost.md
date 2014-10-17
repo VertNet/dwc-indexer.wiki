@@ -3,14 +3,21 @@ Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
 This page shows costs for indexing and harvesting sessions.
-### 2014-10-16
+### 2014-10-17
 CRCM Birds and Mammals n=<br>
 CUML Sound/Film n=<br>
 UNR Herps n=<br>
+OS Fish
+KU Birds
+KU Bird Tissues
+KU Mammals
+KU Herps
+KU Fish
+KU Fish Tissues
 <br>
-Total resources: 3<br>
+Total resources: 10<br>
 Total records: <br>
-Harvest cost: start $1.98 end $<br>
+Harvest cost: start $2.27 end $<br>
 Index cost: start $ end $<br>
 Total harvest cost:  $<br>
 Total index cost: $<br>
