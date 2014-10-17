@@ -1,5 +1,13 @@
 Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 
+Up to date information about a given index can be found with
+
+http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=[index namespace]
+
+For example:
+
+http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-03-12
+
 ### Namespace: index-2014-03-12
 * Name: dwc
 * Text search page: http://goo.gl/w0MOK7
