@@ -330,7 +330,7 @@ Put #0 failed for doc fmnh/amphibiansandreptiles/225987 (Transient error, please
 
 +MCZ Verts: shards: 74 shard_count: 74 mapper-calls: 731441 (93.22/sec avg.) Elapsed time: 02:10:46
 http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=1578277798892DD9B0687
-http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-04-10/mcz_subset_for_vertnet-80c36787-ef17-478c-b8d5-c1b6ed904f42/*&shard_count=80
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-04-10/mcz_subset_for_vertnet-80c36787-ef17-478c-b8d5-c1b6ed904f42/*&shard_count=100
 
 # 2014-04-09
 +NY-Amazonia: shards: 15 shard_count: mapper-calls: 148565 (79.96/sec avg.) Elapsed time: 00:30:58
