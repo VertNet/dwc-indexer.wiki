@@ -17,15 +17,20 @@ http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-03-1
 * Original limit:  10737418240
 * Usage:
 * Status: responsive
-* 11:00 11639596921L (while loading 26 Mar 2014)
+* 2014-03-26
+* 11:00 11639596921L
 * 11:26 12761579749L
 * 11:48 13646012508L
 * 12:59 15612212751L
 * 14:20 19762280254L (document put rate quota errors)
 * 15:26 21527682718L (still increasing, but indexing has failed)
 * 13:56 45579236910L (nearing the end of loading index with 12M records from 2014-03-12, 2014-03-13, and 2014-03-27 harvests)
+* 2014-10-17
+* 11:29 62457510392L
 
 Comments: First attempt to load resulted in quota overrun at 100% capacity of the 10G originally granted. Quota increased to 250G, but loading still had quota overrun for a couple of days. Once records could be loaded again without quota overrun, cleaned the 3038934 records. Redesigned index, then started loading again 25 Mar 2014 with largest data sets first. Loaded somewhere in the neighborhood of 3M records before emitting quota errors again, but these where errors based on the document inserts per minute, not the storage_quota for the index. Continued to load the index more conservatively, with no more than a coule of indexer jobs running simultaneously.
+
+* Schema: {u'family': ['TEXT'], u'stateprovince': ['TEXT'], u'hastypestatus': ['NUMBER'], u'rank': ['NUMBER'], u'county': ['TEXT'], u'occurrenceid': ['TEXT'], u'tissue': ['NUMBER'], u'year': ['TEXT', 'NUMBER'], u'specificepithet': ['TEXT'], u'continent': ['TEXT'], u'resource': ['TEXT'], u'hashid': ['NUMBER'], u'pubdate': ['TEXT'], u'media': ['NUMBER'], u'institutioncode': ['TEXT'], u'class': ['TEXT'], u'location': ['GEO_POINT'], u'fossil': ['NUMBER'], u'type': ['TEXT'], u'islandgroup': ['TEXT'], u'recordedby': ['TEXT'], u'verbatim_record': ['TEXT'], u'catalognumber': ['TEXT'], u'url': ['TEXT'], u'country': ['TEXT'], u'mappable': ['NUMBER'], u'order': ['TEXT'], u'record': ['TEXT'], u'island': ['TEXT'], u'genus': ['TEXT'], u'coordinateuncertaintyinmeters': ['NUMBER'], u'eventdate': ['DATE']}
 
 ### Namespace: index-2014-02-11a
 * Name: dwc
@@ -36,8 +41,13 @@ Comments: First attempt to load resulted in quota overrun at 100% capacity of th
 * Original limit:  10737418240
 * Usage: 0% (17 records)
 * Status: responsive
+* 2014-10-16 
+* 11:20 107118L (17 records)
+* 11:30 107118L (0 records)
 
 Comments: Was originally a 10G index. Quota increased by Google. Was index-cleaned, then records loaded for testing and found responsive.
+
+Schema: {u'family': ['TEXT'], u'stateprovince': ['ATOM', 'TEXT'], u'hastypestatus': ['NUMBER'], u'rank': ['NUMBER'], u'county': ['TEXT'], u'tissue': ['NUMBER'], u'year': ['TEXT'], u'specificepithet': ['TEXT'], u'media': ['NUMBER'], u'institutioncode': ['TEXT'], u'class': ['TEXT'], u'location': ['GEO_POINT'], u'collectorname': ['TEXT'], u'type': ['TEXT'], u'recordedby': ['TEXT'], u'verbatim_record': ['TEXT'], u'catalognumber': ['TEXT'], u'url': ['TEXT'], u'country': ['ATOM', 'TEXT'], u'mappable': ['NUMBER'], u'record': ['TEXT'], u'genus': ['TEXT'], u'eventdate': ['DATE']}
 
 ### Namespace: index-2014-02-11
 * Name: dwc
