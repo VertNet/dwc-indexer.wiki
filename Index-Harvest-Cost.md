@@ -4,24 +4,24 @@ Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
 This page shows costs for indexing and harvesting sessions.
 ### 2014-10-17
-CRCM Birds and Mammals n=<br>
-CUML Sound/Film n=<br>
-UNR Herps n=<br>
-OS Fish
-KU Birds
-KU Bird Tissues
-KU Mammals
-KU Herps
-KU Fish
-KU Fish Tissues
+CRCM Birds and Mammals n=46540<br>
+CUML Sound/Film n=187796<br>
+UNR Herps n=5961<br>
+OS Fish n=18401<br>
+KU Birds n=113482<br>
+KU Bird Tissues n=26880<br>
+KU Mammals n=165366<br>
+KU Herps n=334392<br>
+KU Fish n=41272<br>
+KU Fish Tissues n=10316<br>
 <br>
 Total resources: 10<br>
-Total records: <br>
-Harvest cost: start $2.27 end $<br>
-Index cost: start $ end $<br>
-Total harvest cost:  $<br>
-Total index cost: $<br>
-Total cost: $
+Total records: 950407<br>
+Harvest cost: start $2.27 end $3.17<br>
+Index cost: start $0.92 end $11.45<br>
+Total harvest cost:  $0.90<br>
+Total index cost: $10.53<br>
+Total cost: $11.43
 
 ### 2014-10-10
 AUM Fish n=64330<br>
