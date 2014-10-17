@@ -4,6 +4,17 @@ Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
 This page shows costs for indexing and harvesting sessions.
 ### 2014-10-17
+MCZ n=909530<br>
+<br>
+Total resources: 1<br>
+Total records: 909530<br>
+Harvest cost: start $3.17 end $<br>
+Index cost: start $11:45 end $<br>
+Total harvest cost:  $<br>
+Total index cost: $<br>
+Total cost: $
+
+### 2014-10-17
 CRCM Birds and Mammals n=46540<br>
 CUML Sound/Film n=187796<br>
 UNR Herps n=5961<br>
