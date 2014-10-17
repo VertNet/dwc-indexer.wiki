@@ -1,7 +1,8 @@
 Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 
-### Namespace: index-2014-03-12 http://goo.gl/w0MOK7
+### Namespace: index-2014-03-12
 * Name: dwc
+* Text search page: http://goo.gl/w0MOK7
 * Date: 2014-03-26 11:26
 * Storage usage:   11639596921
 * Storage limit:  268435456000
@@ -18,8 +19,9 @@ Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 
 Comments: First attempt to load resulted in quota overrun at 100% capacity of the 10G originally granted. Quota increased to 250G, but loading still had quota overrun for a couple of days. Once records could be loaded again without quota overrun, cleaned the 3038934 records. Redesigned index, then started loading again 25 Mar 2014 with largest data sets first. Loaded somewhere in the neighborhood of 3M records before emitting quota errors again, but these where errors based on the document inserts per minute, not the storage_quota for the index. Continued to load the index more conservatively, with no more than a coule of indexer jobs running simultaneously.
 
-### Namespace: index-2014-02-11a http://goo.gl/99mhgL
+### Namespace: index-2014-02-11a
 * Name: dwc
+* Text search page: http://goo.gl/99mhgL
 * Date: 2014-03-26 11:26
 * Storage usage:        107118
 * Storage limit:  268435456000
