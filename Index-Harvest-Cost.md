@@ -8,11 +8,11 @@ MCZ n=909530<br>
 <br>
 Total resources: 1<br>
 Total records: 909530<br>
-Harvest cost: start $3.17 end $<br>
-Index cost: start $11:45 end $<br>
-Total harvest cost:  $<br>
-Total index cost: $<br>
-Total cost: $
+Harvest cost: start $3.17 end $3.74<br>
+Index cost: start $11:45 end $22.91<br>
+Total harvest cost:  $0.57<br>
+Total index cost: $10.38<br>
+Total cost: $10.95
 
 ### 2014-10-17
 CRCM Birds and Mammals n=46540<br>
