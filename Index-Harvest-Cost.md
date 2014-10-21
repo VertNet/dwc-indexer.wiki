@@ -10,9 +10,9 @@ HarvestTest n=1<br>
 Total resources: 2<br>
 Total records: 78212<br>
 Harvest cost: start $3.79 end $<br>
-Index cost: start $0.93 end $<br>
+Index cost: start $0.93 end $1.36<br>
 Total harvest cost: $<br>
-Total index cost: $<br>
+Total index cost: $0.43<br>
 Total cost: $
 
 ### 2014-10-17
