@@ -4,13 +4,14 @@ Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
 This page shows costs for indexing and harvesting sessions.
 ### 2014-10-21
-KU Vert Paleo n=<br>
+KU Vert Paleo n=78211<br>
+HarvestTest n=1<br>
 <br>
-Total resources: 1<br>
-Total records: <br>
+Total resources: 2<br>
+Total records: 78212<br>
 Harvest cost: start $3.79 end $<br>
 Index cost: start $0.93 end $<br>
-Total harvest cost: <br>
+Total harvest cost: $<br>
 Total index cost: $<br>
 Total cost: $
 
