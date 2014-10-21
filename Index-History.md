@@ -5,6 +5,11 @@ Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
 # 2014-10-10
+KUBI Vert Paleo: shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-10-21/kubi_vertpaleo-8d7bb8ac-ec9c-420f-88df-48620300a024/*&shard_count=10
+
+# 2014-10-10
 Harvest Test shards:  shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
 
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-10-17/harvesttest-2f5fd8d1-f9a9-462b-9b8c-de909f34df90/*&shard_count=10
