@@ -11,7 +11,7 @@ Total resources: 2<br>
 Total records: 78212<br>
 Harvest cost: start $3.79 end $4.94 (including testing new harvest)<br>
 Index cost: start $0.93 end $1.36<br>
-Total harvest cost: $1.15<br>
+Total harvest cost: $1.15 (including testing new harvest)<br>
 Total index cost: $0.43<br>
 Total cost: $1.58  (including testing new harvest)
 
