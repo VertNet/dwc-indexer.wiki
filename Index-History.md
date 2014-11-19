@@ -4,6 +4,47 @@ Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 
 Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
+# 2014-11-19
+YPM Orn: shards: 15 shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-11-19/ipt_vz_orn-fe9a6232-c2f5-43d4-bcf9-221f49e52f04/*&shard_count=10
+
+YPM Mam: shards: 2 shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-11-19/ipt_vz_mam-4f95247a-b3e9-4acd-8af3-29e4b0b789e9/*&shard_count=10
+
+YPM Ich: shards: 3 shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-11-19/ipt_vz_ich-30042e6c-5729-4810-bb2a-a32bc53529bf/*&shard_count=10
+
+YPM Herp: shards: 4 shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-11-19/ipt_vz_her-1327f267-7b95-42fc-9fdb-674f40638512/*&shard_count=10
+
+YPM VP: shards: 8 shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-11-19/ipt_vp-b03be7d3-21f3-4ee4-be23-5d3fc2150755/*&shard_count=10
+
+(Arctos)DMNS Egg: shard_count: 1 mapper-calls: (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-11-19/dmns_egg-0ca12ed6-6fb9-4b40-b79e-1c91d1203ae5/*&shard_count=10
+
+ANSP Orn: shards: 18 shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-11-19/ansp_orn-8ed79d9f-03ee-430c-87c3-f694d8a1738c/*&shard_count=20
+
+ANSP Mam: shards: 2 shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-11-19/ansp_mam-09c50e43-c574-4d34-ada9-f45976e5239a/*&shard_count=10
+
+ANSP Ich: shards: 15 shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-11-19/ansp_ich-db7a64be-c36c-4320-8386-2a90dae11983/*&shard_count=20
+
+ANSP Herp: shards: 4 shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-11-19/ansp_hrp-c192f759-328c-4d79-8146-a57a73c933e6/*&shard_count=10
+
 # 2014-10-10
 KUBI Vert Paleo: shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
 
@@ -16,7 +57,7 @@ http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03
 
 # 2014-10-10
 AUM Fish shards:  shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
-
+ 
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-10-10/aum_fish-c3d567a4-0370-45fc-b545-09a9b757d126/*&shard_count=10
 
 OSUM Birds: shards: 3 shard_count: 3  mapper-calls:  (/sec avg.) Elapsed time:
