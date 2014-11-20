@@ -3,6 +3,27 @@ Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
 This page shows costs for indexing and harvesting sessions.
+### 2014-11-19
+ANSP Ich n=145141<br>
+ANSP Herp n=34827<br>
+ANSP Mam n=19159<br>
+ANSP Orn n=174350<br>
+DMNS Egg n=6942<br>
+OS Fish n=18405<br>
+YPM Herp n=34307<br>
+YPM Fish n=27552<br>
+YPM Mam n=14424<br>
+YPM Orn n=145519<br>
+YPM VP n=73481<br>
+<br>
+Total resources: 11<br>
+Total records: 694107<br>
+Harvest cost: start $3.92 end $ <br>
+Index cost: start $0.93 end $6.29<br>
+Total harvest cost: $ <br>
+Total index cost: $5.36<br>
+Total cost: $  
+
 ### 2014-10-21
 KU Vert Paleo n=78211<br>
 HarvestTest n=1<br>
