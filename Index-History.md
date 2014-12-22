@@ -4,6 +4,19 @@ Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 
 Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
+# 2014-12-22
+UWBM Bird: shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-12-22/uwbm_birds-a730651e-7451-4618-994a-a65bb6e317d6/*&shard_count=20
+
+UWBM Fish: shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-12-22/uwfc_fish-b41517b1-a174-4143-a464-dfcb70f8ad56/*&shard_count=20
+
++UNR Herps: shards:  shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+http://indexer.vertnet-portal.appspot.com/mapreduce/detail?mapreduce_id=15760617240356E30EA71
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-12-22/unr_herps-75fef2e4-5142-45f8-919a-11b0666a3afe/*&shard_count=1
+
 # 2014-11-19
 YPM Orn: shards: 15 shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
 
