@@ -8,7 +8,7 @@ For example:
 
 http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-03-12
 
-### Namespace: index-2014-03-12
+### Namespace: index-2014-03-12 (http://portal.vertnet.org/ as of 2014-12-22)
 * Name: dwc
 * Text search page: http://goo.gl/w0MOK7
 * Date: 2014-03-26 11:26
@@ -46,6 +46,8 @@ Comments: First attempt to load resulted in quota overrun at 100% capacity of th
 * 2014-10-16 
 * 11:20 107118L (17 records)
 * 11:30 107118L (0 records)
+* 2014-12-22
+* Begin load with new schema DwC 2014. Search shows no records.
 
 Comments: Was originally a 10G index. Quota increased by Google. Was index-cleaned, then records loaded for testing and found responsive.
 
