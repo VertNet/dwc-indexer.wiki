@@ -4,6 +4,23 @@ Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 
 Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
+# 2014-12-26
+MHNH Fish: shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-12-26/mnhn-ic-3fdcc8f9-ac18-43db-b0e8-b5c0da7b76ae/*&shard_count=20
+
+MHNH Mammals: shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-12-26/mnhn-zm-56a228b6-dcd4-4e98-8d26-430147641f20/*&shard_count=10
+
+MHNH Herps: shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-12-26/mnhn-ra-2844979c-b2c4-416c-813f-c86cc024d06f/*&shard_count=20
+
+MHNH Birds: shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2014-12-26/mnhn-zo-91402d7c-57b2-4556-a3fc-8310557d023d/*&shard_count=10
+
 # 2014-12-22
 UWBM Bird: shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
 
