@@ -4,6 +4,28 @@ Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 
 Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
+# 2015-01-07
+BPBM Verts: shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2015-01-07/bpbm_verts-ab7dbac1-df44-4e91-ab1a-20183d85ba64/*&shard_count=20
+
+KUBI Herps: shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2015-01-07/kubi_herps-1523f533-429c-460b-8956-9bde33de31f8/*&shard_count=40
+
+OZCAM ANWC Verts: shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2015-01-07/anwc_all-ba793a95-f880-43a5-be8b-29981f717731/*&shard_count=20
+
+OZCAM AM Verts: shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2015-01-07/am_all-f38c187b-4e8a-401c-84ee-eac3997802da/*&shard_count=50
+
+OZCAM CSIRO Fish: shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2015-01-07/csiro_fish-3be7cd5e-4fe7-4279-96e2-c6e6966e57cf/*&shard_count=10
+
+
 # 2014-12-26
 MHNH Fish: shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
 
