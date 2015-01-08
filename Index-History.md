@@ -5,6 +5,46 @@ Index Workflow Wiki: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
 # 2015-01-07
+OZCAM WAM Verts: shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2015-01-07/wam_all-76a5546b-8d62-4136-8aaf-f77f78f7febf/*&shard_count=40
+
+ROM VP Non-Mammals: shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2015-01-07/vpfossils2-47a1395a-908a-430c-83a1-876789251162/*&shard_count=10
+
+ROM VP Mammals: shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2015-01-07/vpfossils-7657d7b7-508b-4015-b6d9-d4867b781888/*&shard_count=10
+
+UWBM Fish: shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2015-01-07/uwfc_fish-d12a14a7-5f0b-4c78-9993-c7eba53f1c25/*&shard_count=20
+
+OZCAM TMAG Verts: shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2015-01-07/tmag_all-92815b0b-c55f-48c1-9c33-880ffba6b513/*&shard_count=10
+
+OZCAM SAMA Verts: shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2015-01-07/sama_all-56b62f16-cacb-4e26-8dcc-3e996a0a60e8/*&shard_count=20
+
+OZCAM QM Verts: shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2015-01-07/qm_all-10bf58e8-7988-4875-a883-246637e13b65/*&shard_count=20
+
+OZCAM NT Verts: shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2015-01-07/nt_all-87fd4515-5272-4412-be27-9975845dc7a0/*&shard_count=10
+
+OZCAM QVMAG Verts: shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2015-01-07/qvmag_all-9d36c496-076e-409b-9a03-91d9308b2195/*&shard_count=10
+
+UWBM Mammals: shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
+
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2015-01-07/uwbm_mammals-a893e565-44a8-4f66-a35e-314709a30523/*&shard_count=10
+
 BPBM Verts: shard_count:  mapper-calls:  (/sec avg.) Elapsed time: 
 
 http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-03-12&index_name=dwc&gcs_path=vertnet-harvesting/data/2015-01-07/bpbm_verts-ab7dbac1-df44-4e91-ab1a-20183d85ba64/*&shard_count=20
