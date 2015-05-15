@@ -1,4 +1,4 @@
-This is a history of indexing into index-20014-02-11a. More indexing information is captured in the CartoDB index_history table at https://vertnet.cartodb.com/tables/index_history/table.
+This is a history of indexing into index-2014-02-11a. More indexing information is captured in the CartoDB index_history table at https://vertnet.cartodb.com/tables/index_history/table.
 
 Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
