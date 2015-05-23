@@ -137,6 +137,7 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * 2015-05-22 Has documents.
 
 ### Namespace: index000001
+* https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index000001
 * Name: dwc
 * Date: 2014-03-26 11:26
 * Storage usage:   32058766453
