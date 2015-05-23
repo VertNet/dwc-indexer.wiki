@@ -128,7 +128,7 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * Original limit: 10737418240
 * Usage: 0.2%
 * Status: responsive
-* 2015-05-22. In use for Amazonian Biodiversity Portal. Removed resource up through NYBG in error. Needs repopulating.
+* 2015-05-22. In use for Amazonian Biodiversity Portal. Removed resources up through NYBG in error. Needs repopulating.
 
 ### Namespace: index-2014-02-06t
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-06t
@@ -140,7 +140,7 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * Original limit: 10737418240
 * Usage: 0%
 * Status: responsive
-* 2015-05-22 Has documents, including NYBG.
+* 2015-05-22 Has documents, including NYBG. Ran index-clean. Removed 148565 documents.
 
 ### Namespace: index-2014-02-06t2
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-06t2
@@ -152,7 +152,7 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * Original limit: 10737418240
 * Usage: 0%
 * Status: responsive
-* 2015-05-22 Has documents.
+* 2015-05-22 Has documents. Ran index-clean. Removed 10200 documents.
 
 ### Namespace: index000001
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index000001
@@ -164,7 +164,8 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * Original limit: 268435456000
 * Usage: 11.9% 
 * Status: responsive
-* 2015-05-22 Has documents. Ran index-clean.
+* 2015-05-22 Has documents. Ran index-clean. Removed 8166827 documents.
+
 
 ### Namespace: (None)
 * Name: dwc_search
