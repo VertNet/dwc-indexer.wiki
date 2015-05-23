@@ -9,6 +9,8 @@ For example:
 http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-03-12
 
 ### Namespace: index-2014-03-12 (http://portal.vertnet.org/ as of 2014-12-22)
+* http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-03-12
+* https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2014-03-12
 * Name: dwc
 * Text search page: http://goo.gl/w0MOK7
 * Date: 2014-03-26 11:26
@@ -35,6 +37,8 @@ Comments: First attempt to load resulted in quota overrun at 100% capacity of th
 * Schema: {u'family': ['TEXT'], u'stateprovince': ['TEXT'], u'hastypestatus': ['NUMBER'], u'rank': ['NUMBER'], u'county': ['TEXT'], u'occurrenceid': ['TEXT'], u'tissue': ['NUMBER'], u'year': ['TEXT', 'NUMBER'], u'specificepithet': ['TEXT'], u'continent': ['TEXT'], u'resource': ['TEXT'], u'hashid': ['NUMBER'], u'pubdate': ['TEXT'], u'media': ['NUMBER'], u'institutioncode': ['TEXT'], u'class': ['TEXT'], u'location': ['GEO_POINT'], u'fossil': ['NUMBER'], u'type': ['TEXT'], u'islandgroup': ['TEXT'], u'recordedby': ['TEXT'], u'verbatim_record': ['TEXT'], u'catalognumber': ['TEXT'], u'url': ['TEXT'], u'country': ['TEXT'], u'mappable': ['NUMBER'], u'order': ['TEXT'], u'record': ['TEXT'], u'island': ['TEXT'], u'genus': ['TEXT'], u'coordinateuncertaintyinmeters': ['NUMBER'], u'eventdate': ['DATE']}
 
 ### Namespace: index-2014-02-11a
+* http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-11a
+* https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2014-02-11a
 * Name: dwc
 * Text search page: http://goo.gl/99mhgL
 * Date: 2014-03-26 11:26
@@ -56,6 +60,8 @@ Comments: Was originally a 10G index. Quota increased by Google. Was index-clean
 Schema: {u'family': ['TEXT'], u'stateprovince': ['ATOM', 'TEXT'], u'hastypestatus': ['NUMBER'], u'rank': ['NUMBER'], u'county': ['TEXT'], u'tissue': ['NUMBER'], u'year': ['TEXT'], u'specificepithet': ['TEXT'], u'media': ['NUMBER'], u'institutioncode': ['TEXT'], u'class': ['TEXT'], u'location': ['GEO_POINT'], u'collectorname': ['TEXT'], u'type': ['TEXT'], u'recordedby': ['TEXT'], u'verbatim_record': ['TEXT'], u'catalognumber': ['TEXT'], u'url': ['TEXT'], u'country': ['ATOM', 'TEXT'], u'mappable': ['NUMBER'], u'record': ['TEXT'], u'genus': ['TEXT'], u'eventdate': ['DATE']}
 
 ### Namespace: index-2014-02-11
+* http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-11
+* https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2014-02-11
 * Name: dwc
 * Date: 2014-03-26 11:26
 * Storage usage:   32023049013
@@ -67,6 +73,8 @@ Comments: At 2014-03-26 15:39:02.603, started http://indexer.vertnet-portal.apps
 2015-05-22. Search shows no records in index.
 
 ### Namespace: index-2014-02-06
+* http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-06
+* https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2014-02-06
 * Name: dwc
 * Date: 2014-03-26 11:26
 * Storage usage:       7791101 (emptied of documents)
@@ -87,6 +95,8 @@ I 2014-03-21 08:07:18.030
 Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 
 ### Namespace: index-2014-01-10
+* http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-01-10
+* https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2014-01-10
 * Name: dwc
 * Date: 2014-03-26 11:26
 * Storage usage:   26139374438
@@ -97,6 +107,8 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * 2015-05-22 Found to have documents. 
 
 ### Namespace: index-2013-08-08 
+* http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2013-08-08
+* https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2013-08-08
 * Name: dwc
 * Date: 2014-03-26 11:26
 * Storage usage:   32455111726 (~8.5M documents)
@@ -106,7 +118,9 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * Status: responsive
 * 2015-05-22 Found to have documents.
 
-### Namespace: index-2014-02-05a
+### Namespace: index-2014-02-05a (http://amazoniabiodiversity.vertnet-portal.appspot.com/ as of 2014-12-22)
+* http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-05a
+* https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2014-02-05a
 * Name: dwc
 * Date: 2014-03-26 11:26
 * Storage usage:     25560245
@@ -117,6 +131,8 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * 2015-05-22. In use for Amazonian Biodiversity Portal. Removed resource up through NYBG in error. Needs repopulating.
 
 ### Namespace: index-2014-02-06t
+* http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-06t
+* https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2014-02-06t
 * Name: dwc
 * Date: 2014-03-26 11:26
 * Storage usage:    400726362 (emptied of documents)
@@ -127,6 +143,8 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * 2015-05-22 Has documents, including NYBG.
 
 ### Namespace: index-2014-02-06t2
+* http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-06t2
+* https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2014-02-06t2
 * Name: dwc
 * Date: 2014-03-26 11:26
 * Storage usage:     22070956 (emptied of documents)
@@ -137,6 +155,7 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * 2015-05-22 Has documents.
 
 ### Namespace: index000001
+* http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index000001
 * https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index000001
 * Name: dwc
 * Date: 2014-03-26 11:26
