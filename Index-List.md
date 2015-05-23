@@ -46,8 +46,10 @@ Comments: First attempt to load resulted in quota overrun at 100% capacity of th
 * 2014-10-16 
 * 11:20 107118L (17 records)
 * 11:30 107118L (0 records)
-* 2014-12-22
-* Begin load with new schema DwC 2014. Search shows no records.
+* 2014-12-22 Search shows no records in index.
+* 2015-05-22 Search shows no records in index.
+* Begin load with new schema DwC 2014. 
+
 
 Comments: Was originally a 10G index. Quota increased by Google. Was index-cleaned, then records loaded for testing and found responsive.
 
@@ -62,6 +64,7 @@ Schema: {u'family': ['TEXT'], u'stateprovince': ['ATOM', 'TEXT'], u'hastypestatu
 * Status: responsive
 
 Comments: At 2014-03-26 15:39:02.603, started http://indexer.vertnet-portal.appspot.com/index-clean?index_name=dwc&namespace=index-2014-02-11 to clean out the index for re-use since index-2014-03-12 failed with quota errors at around 3M records again. 2014-03-26 22:44:40.281 Finished index-clean on index index-2014-02-11.dwc. Removed 6254379 documents.
+2015-05-22. Search shows no records in index.
 
 ### Namespace: index-2014-02-06
 * Name: dwc
@@ -71,6 +74,7 @@ Comments: At 2014-03-26 15:39:02.603, started http://indexer.vertnet-portal.apps
 * Original limit: 268435456000
 * Usage: 0%
 * Status: not responsive
+* 2015-05-22 Index found to have documents. Removed 1948 records from ccber. No records found after.
 
 Comments: Was 5.3% full with 14324192556L usage. index-cleaned but not responsive. Here is the final output from the cleaning run:
 2014-03-21 08:07:16.902 /index-clean 200 736ms 27kb AppEngine-Google; (+http://code.google.com/appengine) module=default version=indexer
@@ -90,6 +94,7 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * Original limit: 268435456000
 * Usage: 9.7% 
 * Status: not responsive
+* 2015-05-22 Found to have documents. 
 
 ### Namespace: index-2013-08-08 
 * Name: dwc
@@ -99,6 +104,7 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * Original limit: 268435456000
 * Usage: 12.1%
 * Status: responsive
+* 2015-05-22 Found to have documents.
 
 ### Namespace: index-2014-02-05a
 * Name: dwc
@@ -108,6 +114,7 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * Original limit: 10737418240
 * Usage: 0.2%
 * Status: responsive
+* 2015-05-22. In use for Amazonian Biodiversity Portal. Removed resource up through NYBG in error. Needs repopulating.
 
 ### Namespace: index-2014-02-06t
 * Name: dwc
@@ -117,6 +124,7 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * Original limit: 10737418240
 * Usage: 0%
 * Status: responsive
+* 2015-05-22 Has documents, including NYBG.
 
 ### Namespace: index-2014-02-06t2
 * Name: dwc
@@ -126,6 +134,7 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * Original limit: 10737418240
 * Usage: 0%
 * Status: responsive
+* 2015-05-22 Has documents.
 
 ### Namespace: index000001
 * Name: dwc
@@ -135,6 +144,7 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * Original limit: 268435456000
 * Usage: 11.9% 
 * Status: responsive
+* 2015-05-22 Has documents. Ran index-clean.
 
 ### Namespace: (None)
 * Name: dwc_search
