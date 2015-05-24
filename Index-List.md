@@ -104,7 +104,7 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * Original limit: 268435456000
 * Usage: 9.7% 
 * Status: not responsive
-* 2015-05-22 Found to have documents. 
+* 2015-05-22 Found to have documents. Ran index-clean. 
 
 ### Namespace: index-2013-08-08 
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2013-08-08
@@ -116,7 +116,7 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * Original limit: 268435456000
 * Usage: 12.1%
 * Status: responsive
-* 2015-05-22 Found to have documents.
+* 2015-05-22 Found to have documents. Ran index-clean. Removed 8196723 documents.
 
 ### Namespace: index-2014-02-05a (http://amazoniabiodiversity.vertnet-portal.appspot.com/ as of 2014-12-22)
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-05a
