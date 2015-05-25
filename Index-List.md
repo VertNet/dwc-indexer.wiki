@@ -27,10 +27,9 @@ http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-03-1
 * 14:20 19762280254L (document put rate quota errors)
 * 15:26 21527682718L (still increasing, but indexing has failed)
 * 13:56 45579236910L (nearing the end of loading index with 12M records from 2014-03-12, 2014-03-13, and 2014-03-27 harvests)
-* 2014-10-17
-* 11:29 62457510392L
-* 2014-12-22
-* 67333252006L (14,569,231 records)
+* 2014-10-17 11:29 62457510392L
+* 2014-12-22 67333252006L (14,569,231 records)
+* 2015-05-25 81353850720L (17,723,735 records)
 
 Comments: First attempt to load resulted in quota overrun at 100% capacity of the 10G originally granted. Quota increased to 250G, but loading still had quota overrun for a couple of days. Once records could be loaded again without quota overrun, cleaned the 3038934 records. Redesigned index, then started loading again 25 Mar 2014 with largest data sets first. Loaded somewhere in the neighborhood of 3M records before emitting quota errors again, but these where errors based on the document inserts per minute, not the storage_quota for the index. Continued to load the index more conservatively, with no more than a couple of indexer jobs running simultaneously.
 
@@ -51,7 +50,7 @@ Comments: First attempt to load resulted in quota overrun at 100% capacity of th
 * 11:20 107118L (17 records)
 * 11:30 107118L (0 records)
 * 2014-12-22 Search shows no records in index.
-* 2015-05-22 Search shows no records in index.
+* 2015-05-22 Search shows no records in index. "No documents meet these criteria."
 * Begin load with new schema DwC 2014. 
 
 
@@ -68,9 +67,9 @@ Schema: {u'family': ['TEXT'], u'stateprovince': ['ATOM', 'TEXT'], u'hastypestatu
 * Storage limit:  268435456000
 * Original limit: 268435456000
 * Status: responsive
-
-Comments: At 2014-03-26 15:39:02.603, started http://indexer.vertnet-portal.appspot.com/index-clean?index_name=dwc&namespace=index-2014-02-11 to clean out the index for re-use since index-2014-03-12 failed with quota errors at around 3M records again. 2014-03-26 22:44:40.281 Finished index-clean on index index-2014-02-11.dwc. Removed 6254379 documents.
-2015-05-22. Search shows no records in index.
+* 2014-03-26 15:39:02.603, started index-clean to clean out the index for re-use since index-2014-03-12 failed with quota errors at around 3M records again. 
+* 2014-03-26 22:44:40.281 Finished index-clean on index index-2014-02-11.dwc. Removed 6254379 documents.
+* 2015-05-22. Search shows no records in index. "No documents meet these criteria."
 
 ### Namespace: index-2014-02-06
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-06
@@ -82,7 +81,7 @@ Comments: At 2014-03-26 15:39:02.603, started http://indexer.vertnet-portal.apps
 * Original limit: 268435456000
 * Usage: 0%
 * Status: not responsive
-* 2015-05-22 Index found to have documents. Removed 1948 records from ccber. No records found after.
+* 2015-05-22 Index found to have documents. Removed 1948 records from ccber. No records found after. "No documents meet these criteria."
 
 Comments: Was 5.3% full with 14324192556L usage. index-cleaned but not responsive. Here is the final output from the cleaning run:
 2014-03-21 08:07:16.902 /index-clean 200 736ms 27kb AppEngine-Google; (+http://code.google.com/appengine) module=default version=indexer
@@ -104,7 +103,7 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * Original limit: 268435456000
 * Usage: 9.7% 
 * Status: not responsive
-* 2015-05-22 Found to have documents. Ran index-clean. 
+* 2015-05-22 Found to have documents. Ran index-clean. Removed 17204527 documents. Search after does not complete.
 
 ### Namespace: index-2013-08-08 
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2013-08-08
@@ -116,7 +115,7 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * Original limit: 268435456000
 * Usage: 12.1%
 * Status: responsive
-* 2015-05-22 Found to have documents. Ran index-clean. Removed 8196723 documents.
+* 2015-05-22 Found to have documents. Ran index-clean. Removed 8196723 documents. Search after does not complete.
 
 ### Namespace: index-2014-02-05a (http://amazoniabiodiversity.vertnet-portal.appspot.com/ as of 2014-12-22)
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-05a
@@ -140,7 +139,7 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * Original limit: 10737418240
 * Usage: 0%
 * Status: responsive
-* 2015-05-22 Has documents, including NYBG. Ran index-clean. Removed 148565 documents.
+* 2015-05-22 Has documents, including NYBG. Ran index-clean. Removed 148565 documents. Search after shows "No documents meet these criteria."
 
 ### Namespace: index-2014-02-06t2
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-06t2
@@ -152,7 +151,7 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * Original limit: 10737418240
 * Usage: 0%
 * Status: responsive
-* 2015-05-22 Has documents. Ran index-clean. Removed 10200 documents.
+* 2015-05-22 Has documents. Ran index-clean. Removed 10200 documents. Search after shows "No documents meet these criteria."
 
 ### Namespace: index000001
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index000001
@@ -164,7 +163,7 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * Original limit: 268435456000
 * Usage: 11.9% 
 * Status: responsive
-* 2015-05-22 Has documents. Ran index-clean. Removed 8166827 documents.
+* 2015-05-22 Has documents. Ran index-clean. Removed 8166827 documents. Search after does not complete.
 
 
 ### Namespace: (None)
