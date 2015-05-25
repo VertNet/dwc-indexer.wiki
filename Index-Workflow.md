@@ -155,6 +155,33 @@ http://indexer.vertnet-portal.appspot.com/index-delete-resource?resource=schmidt
 Deleting 3038934 records from an index took 195 minutes for an average rate of 15584 records per minute. Operations are theoretically capped at a rate of 15k per minute. Each record deletion is a Search API basic operation, which as of 2014-04-28 is billed at a rate of $0.10/10k operations (https://developers.google.com/appengine/docs/python/search/#Python_Search_API_quotas_and_pricing). Thus, deleting 100k records costs $1. There is currently no single operation to flush an entire index.
 22min/100000 records
 
+## Cleaning an index
+To remove all of the records from an index, the index-clean task must be enabled. It is disabled by default because it's effects are so dangerous. Although it costs nothing to clean an index (all operations are basic search operations), the time and cost to reload the index afterwards makes it better to only enable the task on purpose. To enable the index-clean task, uncomment it in the queue.yaml file so that it appears as follows:
+
+```bash
+# index-clean is dangerous - turn it on only if you really need to
+- name: index-clean
+  rate: 35/s
+  retry_parameters:
+    task_retry_limit: 7
+    task_age_limit: 60m
+    min_backoff_seconds: 30
+    max_backoff_seconds: 960
+    max_doublings: 7
+```
+
+Then redeploy the dwc-indexer app from the project root directory using 
+
+```bash
+appcfg.py update .
+```
+
+After successful deployment the index-clean task should appear as enabled in the App Engine Console. At that point the task can be invoked to remove all of the records from an index by substituting the namespace of the index for [namepspace] in the following URL:
+
+
+http://indexer.vertnet-portal.appspot.com/index-clean?index_name=dwc&namespace=[namespace]
+
+
 ## Using an index
 To set an application to use a particular index, edit appengine_config.py (https://github.com/VertNet/webapp/blob/master/appengine_config.py#L40) with the desired index name:
 
