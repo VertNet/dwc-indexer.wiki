@@ -35,7 +35,7 @@ Comments: First attempt to load resulted in quota overrun at 100% capacity of th
 
 * Schema: {u'family': ['TEXT'], u'stateprovince': ['TEXT'], u'hastypestatus': ['NUMBER'], u'rank': ['NUMBER'], u'county': ['TEXT'], u'occurrenceid': ['TEXT'], u'tissue': ['NUMBER'], u'year': ['TEXT', 'NUMBER'], u'specificepithet': ['TEXT'], u'continent': ['TEXT'], u'resource': ['TEXT'], u'hashid': ['NUMBER'], u'pubdate': ['TEXT'], u'media': ['NUMBER'], u'institutioncode': ['TEXT'], u'class': ['TEXT'], u'location': ['GEO_POINT'], u'fossil': ['NUMBER'], u'type': ['TEXT'], u'islandgroup': ['TEXT'], u'recordedby': ['TEXT'], u'verbatim_record': ['TEXT'], u'catalognumber': ['TEXT'], u'url': ['TEXT'], u'country': ['TEXT'], u'mappable': ['NUMBER'], u'order': ['TEXT'], u'record': ['TEXT'], u'island': ['TEXT'], u'genus': ['TEXT'], u'coordinateuncertaintyinmeters': ['NUMBER'], u'eventdate': ['DATE']}
 
-### Namespace: index-2014-02-11a
+### Namespace: index-2014-02-11a (New index for VN portal)
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-11a
 * https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2014-02-11a
 * Name: dwc
@@ -51,7 +51,7 @@ Comments: First attempt to load resulted in quota overrun at 100% capacity of th
 * 11:30 107118L (0 records)
 * 2014-12-22 Search shows no records in index.
 * 2015-05-22 Search shows no records in index. "No documents meet these criteria."
-* Begin load with new schema DwC 2014. 
+* 2015-05-28 Loaded dwc2015 index schema with http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-02-06t2&index_name=dwc&gcs_path=vertnet-harvesting/data/2015-05-22/mvz_hild-1627c464-1106-4d3c-bf3e-033b3f9d0fcc/*&shard_count=10. Index shows record. Commencing indexing for dwc2015 schema using this namespace.
 
 
 Comments: Was originally a 10G index. Quota increased by Google. Was index-cleaned, then records loaded for testing and found responsive.
@@ -104,6 +104,7 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * Usage: 9.7% 
 * Status: not responsive
 * 2015-05-22 Found to have documents. Ran index-clean. Removed 17204527 documents. Search after does not complete.
+* 2015-05-28 Search showed: "No documents meet these criteria." Loaded dwc2015 index schema with http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index000001&index_name=dwc&gcs_path=vertnet-harvesting/data/2015-05-22/harvesttest-9fbe6712-cf12-4c0f-9a73-f60967ebb485/*&shard_count=10 and the index loaded with the one record and is apparently functional.
 
 ### Namespace: index-2013-08-08 
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2013-08-08
@@ -152,6 +153,7 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * Usage: 0%
 * Status: responsive
 * 2015-05-22 Has documents. Ran index-clean. Removed 10200 documents. Search after shows "No documents meet these criteria."
+* 2015-05-28 Loaded dwc2015 index schema with http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-02-06t2&index_name=dwc&gcs_path=vertnet-harvesting/data/2015-05-22/mvz_hild-1627c464-1106-4d3c-bf3e-033b3f9d0fcc/*&shard_count=10. Tested queries on the index and in the test portal. All functional.
 
 ### Namespace: index000001
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index000001
@@ -164,7 +166,7 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * Usage: 11.9% 
 * Status: responsive
 * 2015-05-22 Has documents. Ran index-clean. Removed 8166827 documents. Search after does not complete.
-
+* 2015-05-28 Search does not complete. Loaded dwc2015 index schema with http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index000001&index_name=dwc&gcs_path=vertnet-harvesting/data/2015-05-22/harvesttest-9fbe6712-cf12-4c0f-9a73-f60967ebb485/*&shard_count=10 and the index loaded with the one record and is apparently functional.
 
 ### Namespace: (None)
 * Name: dwc_search
