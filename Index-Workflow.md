@@ -144,7 +144,9 @@ Specific index search page:
 https://appengine.google.com/search/documents?app_id=s~vertnet-portal&version_id=indexer&indexname=dwc&namespace=index-2014-02-06
 
 ## Deleting a resource from an index
-Deleting a resource does not delete an index, even if it is the last resource in the index, it just deletes all documents for the resource in the index. To delete, we pass a “resource” parameter, which is the prefix to all the resource document ids in the index. This id is constructed from the orgname and title columns of the resource table in CartoDB as (orgname slug/title slug). For example, for the orgname "Schmidt Museum of Natural History, Emporia State University" and title "Schmidt Museum of Natural History_Mammals" in the resource table, the resource would be:
+Deleting a resource does not delete an index, even if it is the last resource in the index, it just deletes all documents for the resource in the index. There are two versions of the resource deleter, one for the dwc2013 type indexes, and one for the newer indexes. 
+
+To delete a resource from a dwc2013-type index (2013-03-12, for example), we pass a “resource” parameter, which is the prefix to all the resource document ids in the index. This id is constructed from the orgname and title columns of the resource table in CartoDB as (orgname slug/title slug). For example, for the orgname "Schmidt Museum of Natural History, Emporia State University" and title "Schmidt Museum of Natural History_Mammals" in the resource table, the resource would be:
 
 schmidt-museum-of-natural-history-emporia-state-university/schmidt-museum-of-natural-history-mammals
 
@@ -152,8 +154,12 @@ The URL to delete the resource from the index runs a task queue:
 
 http://indexer.vertnet-portal.appspot.com/index-delete-resource?resource=schmidt-museum-of-natural-history-emporia-state-university/schmidt-museum-of-natural-history-mammals&index_name=dwc&namespace=[example:index-2014-02-06]
 
-Deleting 3038934 records from an index took 195 minutes for an average rate of 15584 records per minute. Operations are theoretically capped at a rate of 15k per minute. Each record deletion is a Search API basic operation, which as of 2014-04-28 is billed at a rate of $0.10/10k operations (https://developers.google.com/appengine/docs/python/search/#Python_Search_API_quotas_and_pricing). Thus, deleting 100k records costs $1. There is currently no single operation to flush an entire index.
-22min/100000 records
+Deleting 3038934 records from an index took 195 minutes for an average rate of 15584 records per minute. Operations are theoretically capped at a rate of 15k per minute. Each record deletion is a Search API basic operation, which as of 2014-04-28 was billed at a rate of $0.10/10k operations (https://developers.google.com/appengine/docs/python/search/#Python_Search_API_quotas_and_pricing). Thus, deleting 100k records cost $1. There is currently no single operation to flush an entire index.
+22min/100000 records. Note: Deletions no longer have a cost as of some time in 2015.
+
+To delete a resource from a dwc2015-type index (2013-02-11a, for example), we pass a “gbifdatasetid” parameter, which is an identifier for all the records in a resource. The URL to delete the resource from the index runs a task queue:
+
+http://indexer.vertnet-portal.appspot.com/index-delete-dataset?gbifdatasetid=[example:b6015b60-6f96-43a9-88e5-2f41854e8f07]&index_name=dwc&namespace=[example:index-2014-02-06]
 
 ## Cleaning an index
 To remove all of the records from an index, the index-clean task must be enabled. It is disabled by default because it's effects are so dangerous. Although it costs nothing to clean an index (all operations are basic search operations), the time and cost to reload the index afterwards makes it better to only enable the task on purpose. To enable the index-clean task, uncomment it in the queue.yaml file so that it appears as follows:
