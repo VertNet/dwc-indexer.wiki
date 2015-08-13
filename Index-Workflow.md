@@ -5,9 +5,8 @@ Harvest Workflow: https://github.com/VertNet/gulo/wiki/Harvest-Workflow
 Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
 # Costs
-The cost to index is roughly US$1 per 100k records.
-The cost to delete is exactly US$1 per 100k records.
-The baseline cost for App Engine for ~13M records is US$0.91 per day.
+The cost to index is roughly US$1 per 100k records (Dec 2014).
+Deleting documents from the index is free as of Apr 2015.
 
 # Index Information
 To get information about an index using the Search API call search.get_indexes(), for example, for the namespace 'index-2014-03-12':
@@ -43,6 +42,8 @@ git checkout -b feature/newfeature
 ```
 
 Remove the storage folder and all its contents. This is for local deployment and testing only and should not be deployed to App Engine.
+
+When you make changes, update the indexer_version global variable in indexer.py. This is a convenience to understand what is happened in the App Engine logs.
 
 From root, deploy the application to App Engine:
 ```bash
@@ -87,27 +88,20 @@ If you get errors such as the following, remember to remove the storage folder a
 
 2014-06-11 13:13:43,656 ERROR appcfg.py:1679 Invalid character in filename: storage/blobs/dev~vertnet-portal/n/ncoded_gs_file:dm4taGFydmVzdC90Y3djX3ZlcnRzLmNzdg==
 
-## Index all resources in a harvest
-To index everything in a given harvest directory, run:
-
-http://indexer.vertnet-portal.appspot.com/index-gcs-path?gcs_path=vertnet-harvesting/data/2014-02-06/*&shard_count=32&namespace=[example:index-2014-02-06]&index_name=dwc
-
-tells the application to create an index named dwc in the namespace given using all resources found in the Google Cloud Storage path vertnet-harvesting/data/2014-01-11. Notice the "*" at the end to recursively index all of the files within that path.
-
 ## Index one resource
+Throughput quotas on Google App Engine limit the number of simultaneous jobs that can be run. In practice, two resources can be safely indexed at once in seaparate jobs.
+
 A specific resource can be indexed by adding the path to the harvested folder for the resource, the number of shards to use, the namespace for the resulting index, and the index_name as follows:
 
-http://indexer.vertnet-portal.appspot.com/index-gcs-path?gcs_path=vertnet-harvesting/data/2014-02-06/utep_verts-6b4327e6-42d0-436a-b0e0-e81fddc60c73/*&shard_count=6&namespace=[example:index-2014-02-06]&index_name=dwc
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-02-06t2&index_name=dwc&bucket_name=vertnet-harvesting&files_list=data/2015-05-29/uwymv_herp-9f48b5c4-1e8f-42e9-89d5-abcddffae55f/*&shard_count=1
 
-The indexing task can be optimized by setting the shard_count equal to the number of folders within the given resource folder. This will assign a shard per file. You may not get as many shards as you request. Not yet sure why that is. If you do have one shard per file (where all but the last file have 10000 records in them), the time required to finish a job depends on how many shards are actually allocated, how intensive the indexing task is, and load on App Engine. Jobs that do not get enough shards will take twice as long to process. The largest resources (MCZ, AMNH Birds) can take 5 hours to index, while single shard jobs will usually finish within about 10 minutes.
+The indexing task should be optimized by setting the shard_count equal to the number of folders within the given resource folder. This will assign one shard per file. You may not get as many shards as you request. If you do have one shard per file (where all but the last file have 10000 records in them), the time required to finish a job depends on how many shards are actually allocated, how intensive the indexing task is, and load on App Engine. Jobs that do not get enough shards will take twice as long to process. The largest resources (MCZ, AMNH Birds) can take 5 hours to index, while single shard jobs will usually finish within about 10 minutes.
 
 Multiple indexing jobs can be run simultaneously, but more jobs increase the risk of a search.indexDocument() quota limit of 15k documents per minute. If a quota limit is reached, the Dashboard Logs for the indexer version of the vertnet-portal application will show an error such as 
 
 ```bash
 Put #0 failed for doc ucmp/v/4492 (The API call search.IndexDocument() required more quota than is available.)
 ```
-
-In practice, it seems to work pretty well to run on big job in parallel with a series of little jobs if more than one resource needs to be loaded.
 
 ### Monitoring the index job
 The following URL will show the status of the mapreduce tasks for the indexer application:
@@ -154,8 +148,7 @@ The URL to delete the resource from the index runs a task queue:
 
 http://indexer.vertnet-portal.appspot.com/index-delete-resource?resource=schmidt-museum-of-natural-history-emporia-state-university/schmidt-museum-of-natural-history-mammals&index_name=dwc&namespace=[example:index-2014-02-06]
 
-Deleting 3038934 records from an index took 195 minutes for an average rate of 15584 records per minute. Operations are theoretically capped at a rate of 15k per minute. Each record deletion is a Search API basic operation, which as of 2014-04-28 was billed at a rate of $0.10/10k operations (https://developers.google.com/appengine/docs/python/search/#Python_Search_API_quotas_and_pricing). Thus, deleting 100k records cost $1. There is currently no single operation to flush an entire index.
-22min/100000 records. Note: Deletions no longer have a cost as of some time in 2015.
+Deleting 3038934 records from an index took 195 minutes for an average rate of 15584 records per minute. Operations are theoretically capped at a rate of 15k per minute. Each record deletion is a Search API basic operation and in practice has no cost. There is currently no single operation to flush an entire index. Expect to be able to delete 100k documents in about 22 minutes.
 
 To delete a resource from a dwc2015-type index (2013-02-11a, for example), we pass a “gbifdatasetid” parameter, which is an identifier for all the records in a resource. The URL to delete the resource from the index runs a task queue:
 
