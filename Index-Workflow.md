@@ -93,7 +93,7 @@ Throughput quotas on Google App Engine limit the number of simultaneous jobs tha
 
 A specific resource can be indexed by adding the path to the harvested folder for the resource, the number of shards to use, the namespace for the resulting index, and the index_name as follows:
 
-http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-02-06t2&index_name=dwc&bucket_name=vertnet-harvesting&files_list=data/2015-05-29/uwymv_herp-9f48b5c4-1e8f-42e9-89d5-abcddffae55f/*&shard_count=1
+http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=[namespace]&index_name=dwc&bucket_name=vertnet-harvesting&files_list=data/[yyyy-mm-dd]/uwymv_herp-[uuid]/*&shard_count=1
 
 The indexing task should be optimized by setting the shard_count equal to the number of folders within the given resource folder. This will assign one shard per file. You may not get as many shards as you request. If you do have one shard per file (where all but the last file have 10000 records in them), the time required to finish a job depends on how many shards are actually allocated, how intensive the indexing task is, and load on App Engine. Jobs that do not get enough shards will take twice as long to process. The largest resources (MCZ, AMNH Birds) can take 5 hours to index, while single shard jobs will usually finish within about 10 minutes.
 
