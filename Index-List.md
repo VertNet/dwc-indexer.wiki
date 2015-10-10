@@ -6,7 +6,30 @@ http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=[index namespac
 
 For example:
 
-http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-03-12
+http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-11a
+
+### Namespace: index-2014-02-11a (New index for VN portal since 2014-12-22)
+* http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-11a
+* https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2014-02-11a
+* Name: dwc
+* Text search page: http://goo.gl/99mhgL
+* Date: 2014-03-26 11:26
+* Storage usage:        107118
+* Storage limit:  268435456000
+* Original limit:  10737418240
+* Usage: 0% (17 records)
+* Status: responsive
+* 2014-10-16 
+* 11:20 107118L (17 records)
+* 11:30 107118L (0 records)
+* 2014-12-22 Search shows no records in index.
+* 2015-05-22 Search shows no records in index. "No documents meet these criteria."
+* 2015-05-28 Loaded dwc2015 index schema with http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-02-06t2&index_name=dwc&gcs_path=vertnet-harvesting/data/2015-05-22/mvz_hild-1627c464-1106-4d3c-bf3e-033b3f9d0fcc/*&shard_count=10. Index shows record. Commencing indexing for dwc2015 schema using this namespace.
+
+
+Comments: Was originally a 10G index. Quota increased by Google. Was index-cleaned, then records loaded for testing and found responsive.
+
+Schema: {u'family': ['TEXT'], u'stateprovince': ['ATOM', 'TEXT'], u'hastypestatus': ['NUMBER'], u'rank': ['NUMBER'], u'county': ['TEXT'], u'tissue': ['NUMBER'], u'year': ['TEXT'], u'specificepithet': ['TEXT'], u'media': ['NUMBER'], u'institutioncode': ['TEXT'], u'class': ['TEXT'], u'location': ['GEO_POINT'], u'collectorname': ['TEXT'], u'type': ['TEXT'], u'recordedby': ['TEXT'], u'verbatim_record': ['TEXT'], u'catalognumber': ['TEXT'], u'url': ['TEXT'], u'country': ['ATOM', 'TEXT'], u'mappable': ['NUMBER'], u'record': ['TEXT'], u'genus': ['TEXT'], u'eventdate': ['DATE']}
 
 ### Namespace: index-2014-03-12 (http://portal.vertnet.org/ up to 2014-12-22, now obsolete)
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-03-12
@@ -34,29 +57,6 @@ http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-03-1
 Comments: First attempt to load resulted in quota overrun at 100% capacity of the 10G originally granted. Quota increased to 250G, but loading still had quota overrun for a couple of days. Once records could be loaded again without quota overrun, cleaned the 3038934 records. Redesigned index, then started loading again 25 Mar 2014 with largest data sets first. Loaded somewhere in the neighborhood of 3M records before emitting quota errors again, but these where errors based on the document inserts per minute, not the storage_quota for the index. Continued to load the index more conservatively, with no more than a couple of indexer jobs running simultaneously.
 
 * Schema: {u'family': ['TEXT'], u'stateprovince': ['TEXT'], u'hastypestatus': ['NUMBER'], u'rank': ['NUMBER'], u'county': ['TEXT'], u'occurrenceid': ['TEXT'], u'tissue': ['NUMBER'], u'year': ['TEXT', 'NUMBER'], u'specificepithet': ['TEXT'], u'continent': ['TEXT'], u'resource': ['TEXT'], u'hashid': ['NUMBER'], u'pubdate': ['TEXT'], u'media': ['NUMBER'], u'institutioncode': ['TEXT'], u'class': ['TEXT'], u'location': ['GEO_POINT'], u'fossil': ['NUMBER'], u'type': ['TEXT'], u'islandgroup': ['TEXT'], u'recordedby': ['TEXT'], u'verbatim_record': ['TEXT'], u'catalognumber': ['TEXT'], u'url': ['TEXT'], u'country': ['TEXT'], u'mappable': ['NUMBER'], u'order': ['TEXT'], u'record': ['TEXT'], u'island': ['TEXT'], u'genus': ['TEXT'], u'coordinateuncertaintyinmeters': ['NUMBER'], u'eventdate': ['DATE']}
-
-### Namespace: index-2014-02-11a (New index for VN portal)
-* http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-11a
-* https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2014-02-11a
-* Name: dwc
-* Text search page: http://goo.gl/99mhgL
-* Date: 2014-03-26 11:26
-* Storage usage:        107118
-* Storage limit:  268435456000
-* Original limit:  10737418240
-* Usage: 0% (17 records)
-* Status: responsive
-* 2014-10-16 
-* 11:20 107118L (17 records)
-* 11:30 107118L (0 records)
-* 2014-12-22 Search shows no records in index.
-* 2015-05-22 Search shows no records in index. "No documents meet these criteria."
-* 2015-05-28 Loaded dwc2015 index schema with http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-02-06t2&index_name=dwc&gcs_path=vertnet-harvesting/data/2015-05-22/mvz_hild-1627c464-1106-4d3c-bf3e-033b3f9d0fcc/*&shard_count=10. Index shows record. Commencing indexing for dwc2015 schema using this namespace.
-
-
-Comments: Was originally a 10G index. Quota increased by Google. Was index-cleaned, then records loaded for testing and found responsive.
-
-Schema: {u'family': ['TEXT'], u'stateprovince': ['ATOM', 'TEXT'], u'hastypestatus': ['NUMBER'], u'rank': ['NUMBER'], u'county': ['TEXT'], u'tissue': ['NUMBER'], u'year': ['TEXT'], u'specificepithet': ['TEXT'], u'media': ['NUMBER'], u'institutioncode': ['TEXT'], u'class': ['TEXT'], u'location': ['GEO_POINT'], u'collectorname': ['TEXT'], u'type': ['TEXT'], u'recordedby': ['TEXT'], u'verbatim_record': ['TEXT'], u'catalognumber': ['TEXT'], u'url': ['TEXT'], u'country': ['ATOM', 'TEXT'], u'mappable': ['NUMBER'], u'record': ['TEXT'], u'genus': ['TEXT'], u'eventdate': ['DATE']}
 
 ### Namespace: index-2014-02-11
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-11
