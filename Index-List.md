@@ -8,7 +8,7 @@ For example:
 
 http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-03-12
 
-### Namespace: index-2014-03-12 (http://portal.vertnet.org/ as of 2014-12-22)
+### Namespace: index-2014-03-12 (http://portal.vertnet.org/ up to 2014-12-22, now obsolete)
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-03-12
 * https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2014-03-12
 * Name: dwc
