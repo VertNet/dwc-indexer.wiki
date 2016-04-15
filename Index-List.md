@@ -31,6 +31,23 @@ Comments: Was originally a 10G index. Quota increased by Google. Was index-clean
 
 Schema: {u'family': ['TEXT'], u'stateprovince': ['ATOM', 'TEXT'], u'hastypestatus': ['NUMBER'], u'rank': ['NUMBER'], u'county': ['TEXT'], u'tissue': ['NUMBER'], u'year': ['TEXT'], u'specificepithet': ['TEXT'], u'media': ['NUMBER'], u'institutioncode': ['TEXT'], u'class': ['TEXT'], u'location': ['GEO_POINT'], u'collectorname': ['TEXT'], u'type': ['TEXT'], u'recordedby': ['TEXT'], u'verbatim_record': ['TEXT'], u'catalognumber': ['TEXT'], u'url': ['TEXT'], u'country': ['ATOM', 'TEXT'], u'mappable': ['NUMBER'], u'record': ['TEXT'], u'genus': ['TEXT'], u'eventdate': ['DATE']}
 
+### Namespace: index-2014-02-11 (Test index for traits and days of year in VN portal since 2016-04-15)
+* http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-11
+* https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2014-02-11
+* Name: dwc
+* Date: 2014-03-26 11:26
+* Storage usage:   32023049013
+* Storage limit:  268435456000
+* Original limit: 268435456000
+* Status: responsive
+* 2014-03-26 15:39:02.603, started index-clean to clean out the index for re-use since index-2014-03-12 failed with quota errors at around 3M records again. 
+* 2014-03-26 22:44:40.281 Finished index-clean on index index-2014-02-11.dwc. Removed 6254379 documents.
+* 2015-05-22 Search shows no records in index. "No documents meet these criteria."
+* Date: 2016-04-15 Have clean index before load.
+* Storage usage: 0
+* Storage limit: 268435456000
+* Status: responsive
+
 ### Namespace: index-2014-03-12 (http://portal.vertnet.org/ up to 2014-12-22, now obsolete)
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-03-12
 * https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2014-03-12
@@ -57,19 +74,6 @@ Schema: {u'family': ['TEXT'], u'stateprovince': ['ATOM', 'TEXT'], u'hastypestatu
 Comments: First attempt to load resulted in quota overrun at 100% capacity of the 10G originally granted. Quota increased to 250G, but loading still had quota overrun for a couple of days. Once records could be loaded again without quota overrun, cleaned the 3038934 records. Redesigned index, then started loading again 25 Mar 2014 with largest data sets first. Loaded somewhere in the neighborhood of 3M records before emitting quota errors again, but these where errors based on the document inserts per minute, not the storage_quota for the index. Continued to load the index more conservatively, with no more than a couple of indexer jobs running simultaneously.
 
 * Schema: {u'family': ['TEXT'], u'stateprovince': ['TEXT'], u'hastypestatus': ['NUMBER'], u'rank': ['NUMBER'], u'county': ['TEXT'], u'occurrenceid': ['TEXT'], u'tissue': ['NUMBER'], u'year': ['TEXT', 'NUMBER'], u'specificepithet': ['TEXT'], u'continent': ['TEXT'], u'resource': ['TEXT'], u'hashid': ['NUMBER'], u'pubdate': ['TEXT'], u'media': ['NUMBER'], u'institutioncode': ['TEXT'], u'class': ['TEXT'], u'location': ['GEO_POINT'], u'fossil': ['NUMBER'], u'type': ['TEXT'], u'islandgroup': ['TEXT'], u'recordedby': ['TEXT'], u'verbatim_record': ['TEXT'], u'catalognumber': ['TEXT'], u'url': ['TEXT'], u'country': ['TEXT'], u'mappable': ['NUMBER'], u'order': ['TEXT'], u'record': ['TEXT'], u'island': ['TEXT'], u'genus': ['TEXT'], u'coordinateuncertaintyinmeters': ['NUMBER'], u'eventdate': ['DATE']}
-
-### Namespace: index-2014-02-11
-* http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-11
-* https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2014-02-11
-* Name: dwc
-* Date: 2014-03-26 11:26
-* Storage usage:   32023049013
-* Storage limit:  268435456000
-* Original limit: 268435456000
-* Status: responsive
-* 2014-03-26 15:39:02.603, started index-clean to clean out the index for re-use since index-2014-03-12 failed with quota errors at around 3M records again. 
-* 2014-03-26 22:44:40.281 Finished index-clean on index index-2014-02-11.dwc. Removed 6254379 documents.
-* 2015-05-22. Search shows no records in index. "No documents meet these criteria."
 
 ### Namespace: index-2014-02-06
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-06
