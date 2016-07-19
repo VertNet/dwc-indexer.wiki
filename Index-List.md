@@ -48,7 +48,9 @@ Schema: {u'family': ['TEXT'], u'stateprovince': ['ATOM', 'TEXT'], u'hastypestatu
 * Storage limit: 268435456000
 * Status: responsive
 
-### Namespace: index-2014-03-12 (http://portal.vertnet.org/ up to 2014-12-22, now obsolete)
+### Namespace: index-2014-03-12 
+* Was used by http://portal.vertnet.org/ up to 2014-12-22, now obsolete
+* Emptied 2016-07-19 to make it reusable
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-03-12
 * https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2014-03-12
 * Name: dwc
@@ -73,7 +75,81 @@ Schema: {u'family': ['TEXT'], u'stateprovince': ['ATOM', 'TEXT'], u'hastypestatu
 
 Comments: First attempt to load resulted in quota overrun at 100% capacity of the 10G originally granted. Quota increased to 250G, but loading still had quota overrun for a couple of days. Once records could be loaded again without quota overrun, cleaned the 3038934 records. Redesigned index, then started loading again 25 Mar 2014 with largest data sets first. Loaded somewhere in the neighborhood of 3M records before emitting quota errors again, but these where errors based on the document inserts per minute, not the storage_quota for the index. Continued to load the index more conservatively, with no more than a couple of indexer jobs running simultaneously.
 
-* Schema: {u'family': ['TEXT'], u'stateprovince': ['TEXT'], u'hastypestatus': ['NUMBER'], u'rank': ['NUMBER'], u'county': ['TEXT'], u'occurrenceid': ['TEXT'], u'tissue': ['NUMBER'], u'year': ['TEXT', 'NUMBER'], u'specificepithet': ['TEXT'], u'continent': ['TEXT'], u'resource': ['TEXT'], u'hashid': ['NUMBER'], u'pubdate': ['TEXT'], u'media': ['NUMBER'], u'institutioncode': ['TEXT'], u'class': ['TEXT'], u'location': ['GEO_POINT'], u'fossil': ['NUMBER'], u'type': ['TEXT'], u'islandgroup': ['TEXT'], u'recordedby': ['TEXT'], u'verbatim_record': ['TEXT'], u'catalognumber': ['TEXT'], u'url': ['TEXT'], u'country': ['TEXT'], u'mappable': ['NUMBER'], u'order': ['TEXT'], u'record': ['TEXT'], u'island': ['TEXT'], u'genus': ['TEXT'], u'coordinateuncertaintyinmeters': ['NUMBER'], u'eventdate': ['DATE']}
+* Schema: {
+u'catalognumber': ['TEXT'],
+u'class': ['TEXT'], 
+u'continent': ['TEXT'], 
+u'coordinateuncertaintyinmeters': ['NUMBER'],
+u'country': ['TEXT'],
+u'county': ['TEXT'], 
+u'eventdate': ['DATE']
+u'family': ['TEXT'], 
+u'fossil': ['NUMBER'],
+u'genus': ['TEXT'],
+u'hashid': ['NUMBER'], 
+u'hastypestatus': ['NUMBER'], 
+u'institutioncode': ['TEXT'], 
+u'island': ['TEXT'],
+u'islandgroup': ['TEXT'],
+u'location': ['GEO_POINT'],
+u'mappable': ['NUMBER'],
+u'media': ['NUMBER'], 
+u'occurrenceid': ['TEXT'], 
+u'order': ['TEXT'],
+u'pubdate': ['TEXT'], 
+u'rank': ['NUMBER'], 
+u'record': ['TEXT'],
+u'recordedby': ['TEXT'],
+u'resource': ['TEXT'], 
+u'specificepithet': ['TEXT'], 
+u'stateprovince': ['TEXT'], 
+u'tissue': ['NUMBER'], 
+u'type': ['TEXT'],
+u'url': ['TEXT'],
+u'verbatim_record': ['TEXT'],
+u'year': ['TEXT', 'NUMBER'], 
+}
+
+
+* Date: 2016-07-19 13:16T+02:00
+* Storage usage:   80416361337
+* Storage limit:  268435456000
+* Original limit:  10737418240
+Schema: {
+u'catalognumber': ['TEXT'],
+u'class': ['TEXT'],
+u'continent': ['TEXT'],
+u'coordinateuncertaintyinmeters': ['NUMBER'],
+u'country': ['TEXT'],
+u'county': ['TEXT'],
+u'eventdate': ['DATE']
+u'family': ['TEXT'],
+u'fossil': ['NUMBER'],
+u'genus': ['TEXT'],
+u'hashid': ['NUMBER'],
+u'hastypestatus': ['NUMBER'],
+u'institutioncode': ['TEXT'],
+u'island': ['TEXT'],
+u'islandgroup': ['TEXT'],
+u'location': ['GEO_POINT'],
+u'mappable': ['NUMBER'],
+u'media': ['NUMBER'],
+u'occurrenceid': ['TEXT'],
+u'order': ['TEXT'],
+u'pubdate': ['TEXT'],
+u'rank': ['NUMBER'],
+u'record': ['TEXT'],
+u'recordedby': ['TEXT'],
+u'resource': ['TEXT'],
+u'specificepithet': ['TEXT'],
+u'stateprovince': ['TEXT'],
+u'tissue': ['NUMBER'],
+u'type': ['TEXT'],
+u'url': ['TEXT'],
+u'verbatim_record': ['TEXT'],
+u'year': ['TEXT', 'NUMBER'],
+}
+Emptying contents on 2016-07-19 to make it reusable. Old index is definitively no longer needed.
 
 ### Namespace: index-2014-02-06
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-06
