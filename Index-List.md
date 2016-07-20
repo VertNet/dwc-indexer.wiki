@@ -284,6 +284,19 @@ u'waterbody': ['TEXT'],
 u'year': ['TEXT', 'NUMBER'],
 }
 
+### Namespace: index-2013-08-11 (created by mistake)
+* http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2013-08-11
+* https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2013-08-11
+* Name: dwc
+* Date: 2016-07-20 12:35
+* Storage usage:    114486115
+* Storage limit:  10737418240
+* Original limit: 10737418240
+* Usage: %
+* Status: responsive
+* 2016-07-20. Created by mistake when attempting to load index-2013-08-08. Has records from just two data sets. Can be cleaned and re-used. Has schema exactly as defined by the indexer when first using Atom fields for booleans and some other fields.
+
+Schema: {u'haslifestage': ['ATOM'], u'family': ['TEXT', 'ATOM'], u'wasinvasive': ['ATOM'], u'stateprovince': ['TEXT'], u'hastypestatus': ['ATOM'], u'municipality': ['TEXT'], u'lifestage': ['TEXT'], u'rank': ['NUMBER'], u'infraspecificepithet': ['TEXT'], u'county': ['TEXT'], u'networks': ['TEXT'], u'phylum': ['TEXT', 'ATOM'], u'lastindexed': ['TEXT'], u'haslength': ['ATOM'], u'georeferencedby': ['TEXT'], u'catalognumber': ['TEXT'], u'startdayofyear': ['NUMBER'], u'wascaptive': ['ATOM'], u'coordinateuncertaintyinmeters': ['NUMBER'], u'continent': ['TEXT'], u'recordedby': ['TEXT'], u'hasmass': ['ATOM'], u'specificepithet': ['TEXT'], u'vntype': ['ATOM'], u'group': ['TEXT'], u'preparations': ['TEXT'], u'basisofrecord': ['ATOM'], u'year': ['NUMBER'], u'hasmedia': ['ATOM'], u'geodeticdatum': ['TEXT'], u'orgstateprovince': ['TEXT'], u'day': ['NUMBER'], u'member': ['TEXT'], u'mappable': ['ATOM'], u'typestatus': ['TEXT'], u'location': ['GEO_POINT'], u'hastissue': ['ATOM'], u'order': ['TEXT', 'ATOM'], u'recordnumber': ['TEXT'], u'migrator': ['TEXT'], u'kingdom': ['TEXT', 'ATOM'], u'islandgroup': ['TEXT'], u'reproductivecondition': ['TEXT'], u'orgcountry': ['TEXT'], u'institutioncode': ['TEXT'], u'dctype': ['ATOM'], u'iptrecordid': ['ATOM'], u'formation': ['TEXT'], u'locality': ['TEXT'], u'gbifpublisherid': ['ATOM'], u'waterbody': ['TEXT'], u'hashid': ['NUMBER'], u'month': ['NUMBER'], u'verbatim_record': ['TEXT'], u'class': ['TEXT', 'ATOM'], u'vernacularname': ['TEXT'], u'isfossil': ['ATOM'], u'hassex': ['ATOM'], u'license': ['TEXT'], u'country': ['TEXT'], u'lengthinmm': ['NUMBER'], u'georeferenceverificationstatus': ['TEXT'], u'sex': ['TEXT'], u'collectioncode': ['TEXT'], u'bed': ['TEXT'], u'establishmentmeans': ['TEXT'], u'haslicense': ['ATOM'], u'fieldnumber': ['TEXT'], u'island': ['TEXT'], u'scientificname': ['TEXT'], u'genus': ['TEXT', 'ATOM'], u'gbifdatasetid': ['ATOM'], u'eventdate': ['TEXT'], u'enddayofyear': ['NUMBER']}
 
 ### Namespace: index-2014-02-05a (http://amazoniabiodiversity.vertnet-portal.appspot.com/ as of 2014-12-22)
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-05a
