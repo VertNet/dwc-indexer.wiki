@@ -186,7 +186,7 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * 2015-05-22 Found to have documents. Ran index-clean. Removed 17204527 documents. Search after does not complete.
 * 2015-05-28 Search showed: "No documents meet these criteria." Loaded dwc2015 index schema with http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index000001&index_name=dwc&gcs_path=vertnet-harvesting/data/2015-05-22/harvesttest-9fbe6712-cf12-4c0f-9a73-f60967ebb485/*&shard_count=10 and the index loaded with the one record and is apparently functional.
 
-### Namespace: index-2013-08-08 
+### Namespace: index-2013-08-08 (In use for ATOMized version of index with traits - destined for production use)
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2013-08-08
 * https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2013-08-08
 * Name: dwc
@@ -198,6 +198,7 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * Status: responsive
 * 2015-05-22 Found to have documents. Ran index-clean. Removed 8196723 documents. Search after does not complete.
 * 2016-07-19 No documents in index. Started adding documents to test performance of fields that could be made Atom fields to address this issue: https://github.com/VertNet/dwc-indexer/issues/20. See https://github.com/VertNet/dwc-indexer/blob/traiter-atoms/index_utils.py#L141 for the structure of the document.
+* 2016-07-22 Index loading continues. Performance on "boolean" fields is consistently under about 10s. Space taken by index appears to be about 30% less than the same records without the ATOM fields.
 
 As a result, the schema for the index is now:
 Schema: {
@@ -295,6 +296,7 @@ u'year': ['TEXT', 'NUMBER'],
 * Usage: %
 * Status: responsive
 * 2016-07-20. Created by mistake when attempting to load index-2013-08-08. Has records from just two data sets. Can be cleaned and re-used. Has schema exactly as defined by the indexer when first using Atom fields for booleans and some other fields.
+* 2016-07-22. Cleaned of all records.
 
 Schema: {u'haslifestage': ['ATOM'], u'family': ['TEXT', 'ATOM'], u'wasinvasive': ['ATOM'], u'stateprovince': ['TEXT'], u'hastypestatus': ['ATOM'], u'municipality': ['TEXT'], u'lifestage': ['TEXT'], u'rank': ['NUMBER'], u'infraspecificepithet': ['TEXT'], u'county': ['TEXT'], u'networks': ['TEXT'], u'phylum': ['TEXT', 'ATOM'], u'lastindexed': ['TEXT'], u'haslength': ['ATOM'], u'georeferencedby': ['TEXT'], u'catalognumber': ['TEXT'], u'startdayofyear': ['NUMBER'], u'wascaptive': ['ATOM'], u'coordinateuncertaintyinmeters': ['NUMBER'], u'continent': ['TEXT'], u'recordedby': ['TEXT'], u'hasmass': ['ATOM'], u'specificepithet': ['TEXT'], u'vntype': ['ATOM'], u'group': ['TEXT'], u'preparations': ['TEXT'], u'basisofrecord': ['ATOM'], u'year': ['NUMBER'], u'hasmedia': ['ATOM'], u'geodeticdatum': ['TEXT'], u'orgstateprovince': ['TEXT'], u'day': ['NUMBER'], u'member': ['TEXT'], u'mappable': ['ATOM'], u'typestatus': ['TEXT'], u'location': ['GEO_POINT'], u'hastissue': ['ATOM'], u'order': ['TEXT', 'ATOM'], u'recordnumber': ['TEXT'], u'migrator': ['TEXT'], u'kingdom': ['TEXT', 'ATOM'], u'islandgroup': ['TEXT'], u'reproductivecondition': ['TEXT'], u'orgcountry': ['TEXT'], u'institutioncode': ['TEXT'], u'dctype': ['ATOM'], u'iptrecordid': ['ATOM'], u'formation': ['TEXT'], u'locality': ['TEXT'], u'gbifpublisherid': ['ATOM'], u'waterbody': ['TEXT'], u'hashid': ['NUMBER'], u'month': ['NUMBER'], u'verbatim_record': ['TEXT'], u'class': ['TEXT', 'ATOM'], u'vernacularname': ['TEXT'], u'isfossil': ['ATOM'], u'hassex': ['ATOM'], u'license': ['TEXT'], u'country': ['TEXT'], u'lengthinmm': ['NUMBER'], u'georeferenceverificationstatus': ['TEXT'], u'sex': ['TEXT'], u'collectioncode': ['TEXT'], u'bed': ['TEXT'], u'establishmentmeans': ['TEXT'], u'haslicense': ['ATOM'], u'fieldnumber': ['TEXT'], u'island': ['TEXT'], u'scientificname': ['TEXT'], u'genus': ['TEXT', 'ATOM'], u'gbifdatasetid': ['ATOM'], u'eventdate': ['TEXT'], u'enddayofyear': ['NUMBER']}
 
