@@ -4,14 +4,10 @@ Harvest Workflow: https://github.com/VertNet/gulo/wiki/Harvest-Workflow
 
 Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
-# Costs
-The cost to index is roughly US$1 per 100k records (Dec 2014).
-Deleting documents from the index is free as of Apr 2015.
-
 # Index Information
 To get information about an index using the Search API call search.get_indexes(), for example, for the namespace 'index-2014-03-12':
 
-http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-03-12
+http://dev.dwc-indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-03-12
 
 # Harvest First
 Indexing begins with data harvested (https://github.com/VertNet/gulo/wiki/Harvest-Workflow) to Google Cloud Storage at:
@@ -45,41 +41,30 @@ Remove the storage folder and all its contents. This is for local deployment and
 
 When you make changes, update the indexer_version global variable in indexer.py. This is a convenience to understand what is happened in the App Engine logs.
 
-From root, deploy the application to App Engine:
-```bash
-appcfg.py update .
+On 2016-07-22, the indexer was converted to a module using the gcloud tools for deployment in the branch traiter-atoms-microservice (commit ba170b49bf28813a5d23c62d7064f8470c0cf0e1). To deploy the the dev version of the indexer, run the following after setting the configuration for the module in dwc-indexer.yaml:
 ```
-This will deploy to the default version as defined in app.yaml (indexer in the following example):
+gcloud app deploy dwc-indexer.yaml --version dev --no-promote
+```
+This will deploy to the dev version (accessible at http://dev.dwc-indexer.vertnet-portal.appspot.com) with characteristics as defined in dwc-indexer.yaml:
 
-```bash
-application: vertnet-portal
-version: indexer
+```
+service: dwc-indexer
 runtime: python27
 threadsafe: false
 api_version: 1
+instance_class: F2
 ```
 
-The console should give a log of the deployment, something like this:
-```bash
-dev:dwc-indexer tuco$ appcfg.py update .
-05:08 PM Application: vertnet-portal; version: indexer
-05:08 PM Host: appengine.google.com
-05:08 PM 
-Starting update of app: vertnet-portal, version: indexer
-05:08 PM Getting current resource limits.
-Email: gtuco.btuco
-Password for gtuco.btuco: 
-05:08 PM Scanning files on local disk.
-05:08 PM Cloning 383 application files.
-05:08 PM Compilation starting.
-05:09 PM Compilation completed.
-05:09 PM Starting deployment.
-05:09 PM Checking if deployment succeeded.
-05:09 PM Deployment successful.
-05:09 PM Checking if updated app version is serving.
-05:09 PM Completed update of app: vertnet-portal, version: indexer
-05:09 PM Uploading index definitions.
-05:09 PM Uploading task queue entries.
+The console should prompt about the deployment, something like this:
+```
+$ gcloud app deploy dwc-indexer.yaml --version dev --no-promote
+You are about to deploy the following services:
+ - vertnet-portal/dwc-indexer/dev (from [/Users/johnwieczorek/Projects/VertNet/dwc-indexer/dwc-indexer.yaml])
+     Deployed URL: [https://dev-dot-dwc-indexer-dot-vertnet-portal.appspot.com]
+     (add --promote if you also want to make this service available from
+     [https://dwc-indexer-dot-vertnet-portal.appspot.com])
+
+Do you want to continue (Y/n)?  Y
 ```
 
 If you get errors such as the following, remember to remove the storage folder and all its contents before deploying:
@@ -89,15 +74,15 @@ If you get errors such as the following, remember to remove the storage folder a
 2014-06-11 13:13:43,656 ERROR appcfg.py:1679 Invalid character in filename: storage/blobs/dev~vertnet-portal/n/ncoded_gs_file:dm4taGFydmVzdC90Y3djX3ZlcnRzLmNzdg==
 
 ## Index one resource
-Throughput quotas on Google App Engine limit the number of simultaneous jobs that can be run. In practice, two resources can be safely indexed at once in seaparate jobs.
+Throughput quotas on Google App Engine limit the number of simultaneous jobs that can be run. In practice, two resources can be safely indexed at once in separate jobs. 
 
 A specific resource can be indexed by adding the path to the harvested folder for the resource, the number of shards to use, the namespace for the resulting index, and the index_name as follows:
 
-http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=[namespace]&index_name=dwc&bucket_name=vertnet-harvesting&files_list=data/[yyyy-mm-dd]/uwymv_herp-[uuid]/*&shard_count=1
+http://dev.dwc-indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2013-08-08&index_name=dwc&bucket_name=vertnet-harvesting&files_list=processed/[icode]/[gbifdatasetid]/*&shard_count=10
 
-The indexing task should be optimized by setting the shard_count equal to the number of folders within the given resource folder. This will assign one shard per file. You may not get as many shards as you request. If you do have one shard per file (where all but the last file have 10000 records in them), the time required to finish a job depends on how many shards are actually allocated, how intensive the indexing task is, and load on App Engine. Jobs that do not get enough shards will take twice as long to process. The largest resources (MCZ, AMNH Birds) can take 5 hours to index, while single shard jobs will usually finish within about 10 minutes.
+The shard_count is no longer important to specify, the job figures it out how best to optimize. The time required to finish a job depends on how many shards are actually allocated, how intensive the indexing task is, and load on App Engine. The largest resources (MCZ with 909318 records) can take nearly 5 hours to index, while single shard jobs with around 10k records will usually finish within about 2 minutes.
 
-Multiple indexing jobs can be run simultaneously, but more jobs increase the risk of a search.indexDocument() quota limit of 15k documents per minute. If a quota limit is reached, the Dashboard Logs for the indexer version of the vertnet-portal application will show an error such as 
+Multiple indexing jobs can be run simultaneously, but more than two jobs increases the risk of a search.indexDocument() quota limit of 15k documents per minute. If a quota limit is reached, the Dashboard Logs for the indexer version of the vertnet-portal application will show an error such as 
 
 ```bash
 Put #0 failed for doc ucmp/v/4492 (The API call search.IndexDocument() required more quota than is available.)
@@ -109,50 +94,31 @@ The following URL will show the status of the mapreduce tasks for the indexer ap
 http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
 ### Monitoring the logs of the indexing job
-In App Engine, the indexing job can be monitored for errors by visiting the URL for the indexer version of the vertnet-portal application in the App Engine Dashboard at:
+The indexing job can be monitored for errors by visiting the URL for the dwc-indexer version of the vertnet-portal application in Google Cloud Console at:
 
-https://appengine.google.com/logs?app_id=s~vertnet-portal&version_id=indexer.373639464546112887&severity_level_override=0&severity_level=3&filter=&filter_type=regex&date_type=now
+https://console.cloud.google.com/logs/viewer?project=vertnet-portal&expandAll=false&logName=&resource=appengine.googleapis.com%2Fmodule_id%2Fdwc-indexer&minLogLevel=0&lastVisibleTimestampNanos=1469462123595287000
 
 The mapreduce status page for the job includes the parameters sent to the job (shard_count, processing_rate, resource, index_name, and namespace). It also shows the number of records processed as "mapper_calls" and the status of individual shards and the job as a whole.
 
 ### Possible errors
-There are several common errors. The following error appears if the application was deployed without a CartoDB key:
-IOError: [Errno 2] No such file or directory: '/base/data/home/apps/s~vertnet-portal/tuco.373419971726177055/vertnet/service/cdbkey.txt
-
-The file vertnet/service/cdbkey.txt is needed to authenticate communication with CartoDB for the vertnet user. Get a copy of the file from an authorized administrator.
-
-The following error appears if the application was deployed without an App Engine authorization file:
-IOError: [Errno 2] No such file or directory: '/Users/tuco/Projects/VertNet/webapp/auth.txt'
-The file webapp/auth.txt is needed to authenticate communication with App Engine the admin user. Get a copy of the file from an authorized administrator.
-
-The following error appears when App Engine has a glitch. Usually App Engine rcovers from this gracefully by retrying (assumption):
+The following error appears when App Engine has a glitch. Usually App Engine recovers from this gracefully by retrying (assumption):
 Put #0 failed for doc centennial-museum/utep-vertebrates/081330e7-7974-41cb-9dde-762f2a0b8183 (Transient error, please try again.)
 
 ### Searching the index
-As and after indexing occurs, queries can be made on the index to see if records are being added. To do so, in the App Engine Console, select Text Search, then enter the namespace for the index and click on "Refresh indexes", then select the index_name from the resulting list. 
+As and after indexing occurs, queries can be made on the index to see if records are being added. To do so, in the Google Cloud App Engine Console, select Search, then enter the namespace for the index and click on "Refresh indexes", then select the index_name from the resulting list. 
 
 Index namespace page:
-https://appengine.google.com/search/indexes?&app_id=s~vertnet-portal&version_id=index.373657023138207252
+https://console.cloud.google.com/appengine/search?project=vertnet-portal
 
 Specific index search page:
-https://appengine.google.com/search/documents?app_id=s~vertnet-portal&version_id=indexer&indexname=dwc&namespace=index-2014-02-06
+https://console.cloud.google.com/appengine/search/index/dwc?namespace=index-2013-08-08&project=vertnet-portal
 
-## Deleting a resource from an index
-Deleting a resource does not delete an index, even if it is the last resource in the index, it just deletes all documents for the resource in the index. There are two versions of the resource deleter, one for the dwc2013 type indexes, and one for the newer indexes. 
+## Deleting a data set from an index
+Deleting a data set does not delete an index, even if it is the last data set in the index, it just deletes all documents for the data set in the index. Deleting is accomplished by providing the gbifdatasetid of the data set to delete along with the index from which to delete it, using the following template:
 
-To delete a resource from a dwc2013-type index (2013-03-12, for example), we pass a “resource” parameter, which is the prefix to all the resource document ids in the index. This id is constructed from the orgname and title columns of the resource table in CartoDB as (orgname slug/title slug). For example, for the orgname "Schmidt Museum of Natural History, Emporia State University" and title "Schmidt Museum of Natural History_Mammals" in the resource table, the resource would be:
-
-schmidt-museum-of-natural-history-emporia-state-university/schmidt-museum-of-natural-history-mammals
-
-The URL to delete the resource from the index runs a task queue:
-
-http://indexer.vertnet-portal.appspot.com/index-delete-resource?resource=schmidt-museum-of-natural-history-emporia-state-university/schmidt-museum-of-natural-history-mammals&index_name=dwc&namespace=[example:index-2014-02-06]
-
-Deleting 3038934 records from an index took 195 minutes for an average rate of 15584 records per minute. Operations are theoretically capped at a rate of 15k per minute. Each record deletion is a Search API basic operation and in practice has no cost. There is currently no single operation to flush an entire index. Expect to be able to delete 100k documents in about 22 minutes.
-
-To delete a resource from a dwc2015-type index (2013-02-11a, for example), we pass a “gbifdatasetid” parameter, which is an identifier for all the records in a resource. The URL to delete the resource from the index runs a task queue:
-
-http://indexer.vertnet-portal.appspot.com/index-delete-dataset?gbifdatasetid=[example:b6015b60-6f96-43a9-88e5-2f41854e8f07]&index_name=dwc&namespace=[example:index-2014-02-06]
+```
+http://dev.dwc-indexer.vertnet-portal.appspot.com/index-delete-dataset?gbifdatasetid=[gbifdatasetid]&index_name=dwc&namespace=[namespace]
+```
 
 ## Cleaning an index
 To remove all of the records from an index, the index-clean task must be enabled. It is disabled by default because it's effects are so dangerous. Although it costs nothing to clean an index (all operations are basic search operations), the time and cost to reload the index afterwards makes it better to only enable the task on purpose. To enable the index-clean task, uncomment it in the queue.yaml file so that it appears as follows:
@@ -169,109 +135,19 @@ To remove all of the records from an index, the index-clean task must be enabled
     max_doublings: 7
 ```
 
-Then redeploy the dwc-indexer app from the project root directory using 
+Then redeploy the dwc-indexer version using gcloud as described above.
 
-```bash
-appcfg.py update .
-```
+After successful deployment the index-clean task should appear as enabled in the Google Cloud App Engine Console for Tasks:
 
-After successful deployment the index-clean task should appear as enabled in the App Engine Console. At that point the task can be invoked to remove all of the records from an index by substituting the namespace of the index for [namepspace] in the following URL:
+https://console.cloud.google.com/appengine/taskqueues?project=vertnet-portal&tab=PUSH
 
+At that point the task can be invoked to remove all of the records from an index by substituting the namespace of the index for [namepspace] in the following URL:
 
-http://indexer.vertnet-portal.appspot.com/index-clean?index_name=dwc&namespace=[namespace]
-
+http://dev.dwc-indexer.vertnet-portal.appspot.com/index-clean?index_name=dwc&namespace=[namespace]
 
 ## Using an index
-To set an application to use a particular index, edit appengine_config.py (https://github.com/VertNet/webapp/blob/master/appengine_config.py#L40) with the desired index name:
+To set an application to use a particular index, edit appengine_config.py (https://github.com/VertNet/webapp/blob/master/appengine_config.py#L49) with the desired index name:
 
 ```bash
             return 'index-2014-02-06'
 ```
-
-# Testing in a Development Environment
-To run tests in App Engine on a development environment, install the latest Google App Engine.
-
-In the dwc-indexer directory, get the latest for the branch you are testing. For example,
-
-```bash
-cd dwc-indexer
-git checkout feature/verbatimrecord
-git pull origin feature/verbatimrecord
-```
-
-Remove the dwc-indexer/storage folder completely. Then run the dwc-indexer application locally:
-
-```bash
-dev_appserver.py --storage_path=./storage .
-```
-
-To process the snippets of 10 records or less of harvested data files in the dwc directory into the local data store, open browser to:
-
-```bash
-http://localhost:8080/bootstrap-gcs
-```
-
-The processed data populate the storage directory and the finished bootstrap process will open the browser to the local blobstore where they are saved at
-
-http://localhost:8000/blobstore
-
-To index the bootstrapped data, use the index_name 'dwc' and namespace 'dwcns' to match the default settings that allow the index to be used in the local portal. Index by opening the browser to:
-
-```bash
-http://localhost:8080/index-gcs-path?index_name=dwc&namespace=dwcns&gcs_path=vn-harvest/*
-```
-
-A specific subset of resources can be indexed by specifying the appropriate path, such as
-
-```bash
-http://localhost:8080/index-gcs-path?index_name=dwc&namespace=dwcns&gcs_path=vn-harvest/kstc*
-```
-
-to index all of the resources beginning with kstc at the harvesting storage location.
-
-Check the status of the indexing job from 
-
-```bash
-http://localhost:8080/mapreduce/status 
-```
-
-and you can also monitor it in the dev_appserver terminal window. When the MR job finishes successfully, the dev_appserver terminal window will display an INFO message similar to this:
-
-INFO     2014-02-12 14:31:43,094 module.py:617] default: "POST /mapreduce/finalizejob_callback/15787653733484AD05D5F HTTP/1.1" 200 -
-
-look at the data in the search interface for the index namespace. For example,
-
-```bash
-http://localhost:8000/search/index?namespace=dwcns&index=dwc
-```
-
-You can delete a resource by invoking index-delete-resource with resource value equal to the resource_id slug as explained under deleting a resource, above. One can use the optional dryrun parameter, which logs the deletes that would occur, but does not delete them.
-
-```bash
-http://localhost:8080/index-delete-resource?resource=charles-r-conner-museum/crcm-vertebrate-collection&index_name=dwc&namespace=dwcns&dryrun=1
-```
-
-Stop the dwc-indexer app using CTRL-C in the dev_appserver terminal window.
-
-### Test Portal Locally
-In the development environment, the index namespace in appengine_config.py should be dwcns by default. Should be no reason to change anything there.
-
-To use the newly created index in a portal running locally, either clone the webapp repository or check out the latest:
-
-```bash
-cd webapp
-git checkout master
-git pull origin master
-```
-
-With the indexer stopped, run the portal locally from the webapp directory:
-
-```bash
-dev_appserver.py --storage_path=../dwc-indexer/storage ./app-dev.yaml
-```
-
-Open browser to test the portal locally:
-http://localhost:8080
-
-# References:
-Google App Engine Index Building - https://developers.google.com/appengine/articles/index_building
