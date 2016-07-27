@@ -2,7 +2,7 @@ Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
 Indexing is part of the VertNet Data Mobilization Workflow (https://github.com/VertNet/toolkit/wiki/Mobilization-Steps).
 
-Before indexing, complete the post-harvest processing ().
+Before indexing, complete the post-harvest processing (https://github.com/VertNet/post-harvest-processor/wiki/Post-Harvest-Processing-Workflow).
 
 # Index Information
 To get information about an index using the Search API call search.get_indexes(), for example, for the namespace 'index-2014-03-12':
