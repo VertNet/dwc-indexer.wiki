@@ -4,27 +4,18 @@ Indexing is part of the VertNet Data Mobilization Workflow (https://github.com/V
 
 Before indexing, complete the post-harvest processing (https://github.com/VertNet/post-harvest-processor/wiki/Post-Harvest-Processing-Workflow).
 
-# Index Information
-To get information about an index using the Search API call search.get_indexes(), for example, for the namespace 'index-2014-03-12':
+# Indexing
+Indexing loads post-harvest processed records into an AppEngine index, which is the data store for the VertNet portal, search API (https://github.com/VertNet/webapp/wiki/The-API-search-function) and download API (https://github.com/VertNet/webapp/wiki/The-API-download-function).
 
-http://dev.dwc-indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-03-12
+Before indexing, make sure the code you are using is up to date:
 
-# Then Index
-Indexing is in its own code repository at the following URL:
-
-https://github.com/VertNet/dwc-indexer
-
-Make sure the code you are deploying is up to date.
-
-```bash
+```
 git checkout master
-git pull
-git checkout -b feature/newfeature
 ```
 
 Remove the storage folder and all its contents. This is for local deployment and testing only and should not be deployed to App Engine.
 
-When you make changes, update the indexer_version global variable in indexer.py. This is a convenience to understand what is happened in the App Engine logs.
+When you make changes, update the __version__ global variable in indexer.py. This is a convenience to understand the App Engine logs.
 
 On 2016-07-22, the indexer was converted to a module using the gcloud tools for deployment in the branch traiter-atoms-microservice (commit ba170b49bf28813a5d23c62d7064f8470c0cf0e1). To deploy the the dev version of the indexer, run the following after setting the configuration for the module in dwc-indexer.yaml:
 ```
