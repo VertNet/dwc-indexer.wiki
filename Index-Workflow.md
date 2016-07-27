@@ -2,25 +2,12 @@ Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
 
 Indexing is part of the VertNet Data Mobilization Workflow (https://github.com/VertNet/toolkit/wiki/Mobilization-Steps).
 
+Before indexing, complete the post-harvest processing ().
+
 # Index Information
 To get information about an index using the Search API call search.get_indexes(), for example, for the namespace 'index-2014-03-12':
 
 http://dev.dwc-indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-03-12
-
-# Harvest First
-Indexing begins with data harvested (https://github.com/VertNet/gulo/wiki/Harvest-Workflow) to Google Cloud Storage at:
-
-https://cloud.google.com/console/project/apps~vertnet-portal/storage/vertnet-harvesting/data/ 
-
-The harvester automatically makes a folder named for the date the harvest was begun, such as:
-
-https://cloud.google.com/console/project/apps~vertnet-portal/storage/vertnet-harvesting/data/2014-02-06/
-
-Folders are made for each harvested resource using a concatenation of the resource short name from the IPT and a UUID generated during harvest, to create a folder of the form:
-
-https://cloud.google.com/console/project/apps~vertnet-portal/storage/vertnet-harvesting/data/2014-02-06/uta_herps-ab66591b-c17a-47b7-86e7-a6843e602c9b/
-
-Within the folder for the resource are one or more files that have been split into 10000 or less records and prepared for indexing from the original Darwin Core Archive. These files have the usual names from a split command (aa, ab, ac, etc.).
 
 # Then Index
 Indexing is in its own code repository at the following URL:
