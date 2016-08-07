@@ -132,7 +132,7 @@ Comments: Was originally a 10G index. Quota increased by Google. Was index-clean
 
 Schema: {u'family': ['TEXT'], u'stateprovince': ['ATOM', 'TEXT'], u'hastypestatus': ['NUMBER'], u'rank': ['NUMBER'], u'county': ['TEXT'], u'tissue': ['NUMBER'], u'year': ['TEXT'], u'specificepithet': ['TEXT'], u'media': ['NUMBER'], u'institutioncode': ['TEXT'], u'class': ['TEXT'], u'location': ['GEO_POINT'], u'collectorname': ['TEXT'], u'type': ['TEXT'], u'recordedby': ['TEXT'], u'verbatim_record': ['TEXT'], u'catalognumber': ['TEXT'], u'url': ['TEXT'], u'country': ['ATOM', 'TEXT'], u'mappable': ['NUMBER'], u'record': ['TEXT'], u'genus': ['TEXT'], u'eventdate': ['DATE']}
 
-### Namespace: index-2014-02-11 (Test index for traits and days of year in VN portal since 2016-04-15. Not in production use.)
+### Namespace: index-2014-02-11 (Test index for traits. Not certain if functional. Test search before using https://console.cloud.google.com/appengine/search/index/dwc?namespace=index-2014-02-11&project=vertnet-portal. )
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-11
 * https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2014-02-11
 * Name: dwc
@@ -149,6 +149,7 @@ Schema: {u'family': ['TEXT'], u'stateprovince': ['ATOM', 'TEXT'], u'hastypestatu
 * Storage limit: 268435456000
 * Status: responsive
 * 2016-07-26 Retains residual records (~8.5M) of an aborted index, one that was replaced by the Atomized version (index-2013-08-08) to improve performance.
+* 2016-08-07 Removed 4728811 documents to clear the index. Unclear if it is functional now. Check before using. 
 
 ### Namespace: index-2014-03-12 
 * Was used by http://portal.vertnet.org/ up to 2014-12-22, now obsolete
