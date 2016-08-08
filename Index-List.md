@@ -132,7 +132,7 @@ Comments: Was originally a 10G index. Quota increased by Google. Was index-clean
 
 Schema: {u'family': ['TEXT'], u'stateprovince': ['ATOM', 'TEXT'], u'hastypestatus': ['NUMBER'], u'rank': ['NUMBER'], u'county': ['TEXT'], u'tissue': ['NUMBER'], u'year': ['TEXT'], u'specificepithet': ['TEXT'], u'media': ['NUMBER'], u'institutioncode': ['TEXT'], u'class': ['TEXT'], u'location': ['GEO_POINT'], u'collectorname': ['TEXT'], u'type': ['TEXT'], u'recordedby': ['TEXT'], u'verbatim_record': ['TEXT'], u'catalognumber': ['TEXT'], u'url': ['TEXT'], u'country': ['ATOM', 'TEXT'], u'mappable': ['NUMBER'], u'record': ['TEXT'], u'genus': ['TEXT'], u'eventdate': ['DATE']}
 
-### Namespace: index-2014-02-11 (Test index for traits. Not certain if functional. Test search before using https://console.cloud.google.com/appengine/search/index/dwc?namespace=index-2014-02-11&project=vertnet-portal. )
+### Namespace: index-2014-02-11 (Test index for traits. Not certain if functional. Test search before using. )
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-11
 * https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2014-02-11
 * Name: dwc
