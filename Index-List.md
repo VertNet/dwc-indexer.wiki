@@ -8,7 +8,7 @@ For example:
 
 http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-11a
 
-### Namespace: index-2013-08-08 (In use for ATOMized version of index with traits)
+### Namespace: index-2013-08-08 (In use for ATOMized version of index with traits since 2016-07-26)
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2013-08-08
 * https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2013-08-08
 * Name: dwc
