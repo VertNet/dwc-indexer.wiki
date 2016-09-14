@@ -1,4 +1,4 @@
-Task Queue Status: http://indexer.vertnet-portal.appspot.com/mapreduce/status
+Task Queue Status: http://dwc-indexer.vertnet-portal.appspot.com/mapreduce/status
 
 Indexing is part of the VertNet Data Mobilization Workflow (https://github.com/VertNet/toolkit/wiki/Mobilization-Steps).
 
@@ -67,7 +67,7 @@ Put #0 failed for doc ucmp/v/4492 (The API call search.IndexDocument() required 
 ### Monitoring the index job
 The following URL will show the status of the mapreduce tasks for the indexer application:
 
-http://indexer.vertnet-portal.appspot.com/mapreduce/status
+http://dwc-indexer.vertnet-portal.appspot.com/mapreduce/status
 
 ### Monitoring the logs of the indexing job
 The indexing job can be monitored for errors by visiting the URL for the dwc-indexer version of the vertnet-portal application in Google Cloud Console at:
