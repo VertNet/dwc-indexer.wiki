@@ -17,28 +17,18 @@ Remove the storage folder and all its contents. This is for local deployment and
 
 When you make changes, update the __version__ global variable in indexer.py. This is a convenience to understand the App Engine logs.
 
-On 2016-07-22, the indexer was converted to a module using the gcloud tools for deployment in the branch traiter-atoms-microservice (commit ba170b49bf28813a5d23c62d7064f8470c0cf0e1). To deploy the the dev version of the indexer, run the following after setting the configuration for the module in dwc-indexer.yaml:
+On 2016-07-22, the indexer was converted to a module using the gcloud tools for deployment in the branch traiter-atoms-microservice (commit ba170b49bf28813a5d23c62d7064f8470c0cf0e1), later merged into master. Deployment instructions and parameters (such as the VM instance class to use) are given in the service configuration file dwc-indexer.yaml. To deploy to the production version, use:
 ```
-gcloud app deploy dwc-indexer.yaml --version dev --no-promote
+gcloud app deploy dwc-indexer.yaml --version prod --promote
 ```
-This will deploy to the dev version (accessible at http://dev.dwc-indexer.vertnet-portal.appspot.com) with characteristics as defined in dwc-indexer.yaml:
-
-```
-service: dwc-indexer
-runtime: python27
-threadsafe: false
-api_version: 1
-instance_class: F2
-```
+This will deploy to the version accessible at http://dwc-indexer.vertnet-portal.appspot.com.
 
 The console should prompt about the deployment, something like this:
 ```
-$ gcloud app deploy dwc-indexer.yaml --version dev --no-promote
+$ gcloud app deploy dwc-indexer.yaml --version prod --promote
 You are about to deploy the following services:
- - vertnet-portal/dwc-indexer/dev (from [/Users/johnwieczorek/Projects/VertNet/dwc-indexer/dwc-indexer.yaml])
-     Deployed URL: [https://dev-dot-dwc-indexer-dot-vertnet-portal.appspot.com]
-     (add --promote if you also want to make this service available from
-     [https://dwc-indexer-dot-vertnet-portal.appspot.com])
+ - vertnet-portal/dwc-indexer/prod (from [/Users/johnwieczorek/Projects/VertNet/dwc-indexer/dwc-indexer.yaml])
+     Deployed URL: [https://dwc-indexer-dot-vertnet-portal.appspot.com]
 
 Do you want to continue (Y/n)?  Y
 ```
