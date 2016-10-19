@@ -44,7 +44,7 @@ Throughput quotas on Google App Engine limit the number of simultaneous jobs tha
 
 A specific resource can be indexed by adding the path to the harvested folder for the resource, the number of shards to use, the namespace for the resulting index, and the index_name as follows:
 
-http://dev.dwc-indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2013-08-08&index_name=dwc&bucket_name=vertnet-harvesting&files_list=processed/[icode]/[gbifdatasetid]/*&shard_count=10
+http://dwc-indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2013-08-08&index_name=dwc&bucket_name=vertnet-harvesting&files_list=processed/[icode]/[gbifdatasetid]/*&shard_count=10
 
 The shard_count is no longer important to specify, the job figures it out how best to optimize. The time required to finish a job depends on how many shards are actually allocated, how intensive the indexing task is, and load on App Engine. The largest resources (MCZ with 909318 records) can take nearly 5 hours to index, while single shard jobs with around 10k records will usually finish within about 2 minutes.
 
@@ -83,7 +83,7 @@ https://console.cloud.google.com/appengine/search/index/dwc?namespace=index-2013
 Deleting a data set does not delete an index, even if it is the last data set in the index, it just deletes all documents for the data set in the index. Deleting is accomplished by providing the gbifdatasetid of the data set to delete along with the index from which to delete it, using the following template:
 
 ```
-http://dev.dwc-indexer.vertnet-portal.appspot.com/index-delete-dataset?gbifdatasetid=[gbifdatasetid]&index_name=dwc&namespace=[namespace]
+http://dwc-indexer.vertnet-portal.appspot.com/index-delete-dataset?gbifdatasetid=[gbifdatasetid]&index_name=dwc&namespace=[namespace]
 ```
 
 ## Cleaning an index
@@ -109,7 +109,7 @@ https://console.cloud.google.com/appengine/taskqueues?project=vertnet-portal&tab
 
 At that point the task can be invoked to remove all of the records from an index by substituting the namespace of the index for [namepspace] in the following URL:
 
-http://dev.dwc-indexer.vertnet-portal.appspot.com/index-clean?index_name=dwc&namespace=[namespace]
+http://dwc-indexer.vertnet-portal.appspot.com/index-clean?index_name=dwc&namespace=[namespace]
 
 ## Using an index
 To set an application to use a particular index, edit appengine_config.py (https://github.com/VertNet/webapp/blob/master/appengine_config.py#L49) with the desired index name:
