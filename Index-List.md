@@ -8,7 +8,7 @@ For example:
 
 http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-11a
 
-### Namespace: index-2013-08-08 (In use for ATOMized version of index with traits since 2016-07-26)
+### Namespace: index-2013-08-08 (ACTIVE: ATOMized version of index with traits since 2016-07-26)
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2013-08-08
 * https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2013-08-08
 * Name: dwc
@@ -109,7 +109,20 @@ u'waterbody': ['TEXT'],
 u'year': ['TEXT', 'NUMBER'],
 }
 
-### Namespace: index-2014-02-11a (New index for VN portal from 2014-12-22 to 2016-07-26)
+### Namespace: index-2014-02-05a (ACTIVE: http://amazoniabiodiversity.vertnet-portal.appspot.com/ as of 2014-12-22)
+* http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-05a
+* https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2014-02-05a
+* Name: dwc
+* Date: 2014-03-26 11:26
+* Storage usage:     25560245
+* Storage limit:  10737418240
+* Original limit: 10737418240
+* Usage: 0.2%
+* Status: responsive
+* 2015-05-22. In use for Amazonian Biodiversity Portal. Removed resources up through NYBG in error. Needs repopulating.
+* 2016-10-21. Storage usage 1505452858. 
+
+### Namespace: index-2014-02-11a (INACTIVE: Production index for VN portal from 2014-12-22 to 2016-07-26)
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-11a
 * https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2014-02-11a
 * Name: dwc
@@ -127,12 +140,11 @@ u'year': ['TEXT', 'NUMBER'],
 * 2015-05-22 Search shows no records in index. "No documents meet these criteria."
 * 2015-05-28 Loaded dwc2015 index schema with http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-02-06t2&index_name=dwc&gcs_path=vertnet-harvesting/data/2015-05-22/mvz_hild-1627c464-1106-4d3c-bf3e-033b3f9d0fcc/*&shard_count=10. Index shows record. Commencing indexing for dwc2015 schema using this namespace.
 
-
 Comments: Was originally a 10G index. Quota increased by Google. Was index-cleaned, then records loaded for testing and found responsive.
 
 Schema: {u'family': ['TEXT'], u'stateprovince': ['ATOM', 'TEXT'], u'hastypestatus': ['NUMBER'], u'rank': ['NUMBER'], u'county': ['TEXT'], u'tissue': ['NUMBER'], u'year': ['TEXT'], u'specificepithet': ['TEXT'], u'media': ['NUMBER'], u'institutioncode': ['TEXT'], u'class': ['TEXT'], u'location': ['GEO_POINT'], u'collectorname': ['TEXT'], u'type': ['TEXT'], u'recordedby': ['TEXT'], u'verbatim_record': ['TEXT'], u'catalognumber': ['TEXT'], u'url': ['TEXT'], u'country': ['ATOM', 'TEXT'], u'mappable': ['NUMBER'], u'record': ['TEXT'], u'genus': ['TEXT'], u'eventdate': ['DATE']}
 
-### Namespace: index-2014-02-11 (Test index for traits. Not certain if functional. Test search before using. )
+### Namespace: index-2014-02-11 (INACTIVE: Shows as empty. Test before using.)
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-11
 * https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2014-02-11
 * Name: dwc
@@ -151,7 +163,7 @@ Schema: {u'family': ['TEXT'], u'stateprovince': ['ATOM', 'TEXT'], u'hastypestatu
 * 2016-07-26 Retains residual records (~8.5M) of an aborted index, one that was replaced by the Atomized version (index-2013-08-08) to improve performance.
 * 2016-08-07 Removed 4728811 documents to clear the index. Unclear if it is functional now. Check before using. 
 
-### Namespace: index-2014-03-12 
+### Namespace: index-2014-03-12 (INACTIVE: Shows as empty. Test before using.)
 * Was used by http://portal.vertnet.org/ up to 2014-12-22, now obsolete
 * Emptied 2016-07-19 to make it reusable
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-03-12
@@ -255,7 +267,7 @@ Emptying contents on 2016-07-19 to make it reusable. Old index is definitively n
 
 * 2016-07-26 Index empty. 
 
-### Namespace: index-2014-02-06
+### Namespace: index-2014-02-06 (INACTIVE: Shows as empty. Test before using.)
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-06
 * https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2014-02-06
 * Name: dwc
@@ -277,7 +289,7 @@ Queuing index-clean task with params {'ndeleted': 8335200, 'max_delete': u'', 'n
 I 2014-03-21 08:07:18.030
 Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 
-### Namespace: index-2014-01-10
+### Namespace: index-2014-01-10 (INACTIVE: Shows as having one record 8352 bytes. Test before using.)
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-01-10
 * https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2014-01-10
 * Name: dwc
@@ -289,8 +301,9 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 * Status: not responsive
 * 2015-05-22 Found to have documents. Ran index-clean. Removed 17204527 documents. Search after does not complete.
 * 2015-05-28 Search showed: "No documents meet these criteria." Loaded dwc2015 index schema with http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index000001&index_name=dwc&gcs_path=vertnet-harvesting/data/2015-05-22/harvesttest-9fbe6712-cf12-4c0f-9a73-f60967ebb485/*&shard_count=10 and the index loaded with the one record and is apparently functional.
+* 2016-10-21 listing shows 8352 used for one test record.
 
-### Namespace: index-2013-08-11 (created by mistake)
+### Namespace: index-2013-08-11 (INACTIVE: small, empty)
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2013-08-11
 * https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2013-08-11
 * Name: dwc
@@ -305,19 +318,7 @@ Finished index-clean on index index-2014-02-06.dwc. Removed 8335228 documents.
 
 Schema: {u'haslifestage': ['ATOM'], u'family': ['TEXT', 'ATOM'], u'wasinvasive': ['ATOM'], u'stateprovince': ['TEXT'], u'hastypestatus': ['ATOM'], u'municipality': ['TEXT'], u'lifestage': ['TEXT'], u'rank': ['NUMBER'], u'infraspecificepithet': ['TEXT'], u'county': ['TEXT'], u'networks': ['TEXT'], u'phylum': ['TEXT', 'ATOM'], u'lastindexed': ['TEXT'], u'haslength': ['ATOM'], u'georeferencedby': ['TEXT'], u'catalognumber': ['TEXT'], u'startdayofyear': ['NUMBER'], u'wascaptive': ['ATOM'], u'coordinateuncertaintyinmeters': ['NUMBER'], u'continent': ['TEXT'], u'recordedby': ['TEXT'], u'hasmass': ['ATOM'], u'specificepithet': ['TEXT'], u'vntype': ['ATOM'], u'group': ['TEXT'], u'preparations': ['TEXT'], u'basisofrecord': ['ATOM'], u'year': ['NUMBER'], u'hasmedia': ['ATOM'], u'geodeticdatum': ['TEXT'], u'orgstateprovince': ['TEXT'], u'day': ['NUMBER'], u'member': ['TEXT'], u'mappable': ['ATOM'], u'typestatus': ['TEXT'], u'location': ['GEO_POINT'], u'hastissue': ['ATOM'], u'order': ['TEXT', 'ATOM'], u'recordnumber': ['TEXT'], u'migrator': ['TEXT'], u'kingdom': ['TEXT', 'ATOM'], u'islandgroup': ['TEXT'], u'reproductivecondition': ['TEXT'], u'orgcountry': ['TEXT'], u'institutioncode': ['TEXT'], u'dctype': ['ATOM'], u'iptrecordid': ['ATOM'], u'formation': ['TEXT'], u'locality': ['TEXT'], u'gbifpublisherid': ['ATOM'], u'waterbody': ['TEXT'], u'hashid': ['NUMBER'], u'month': ['NUMBER'], u'verbatim_record': ['TEXT'], u'class': ['TEXT', 'ATOM'], u'vernacularname': ['TEXT'], u'isfossil': ['ATOM'], u'hassex': ['ATOM'], u'license': ['TEXT'], u'country': ['TEXT'], u'lengthinmm': ['NUMBER'], u'georeferenceverificationstatus': ['TEXT'], u'sex': ['TEXT'], u'collectioncode': ['TEXT'], u'bed': ['TEXT'], u'establishmentmeans': ['TEXT'], u'haslicense': ['ATOM'], u'fieldnumber': ['TEXT'], u'island': ['TEXT'], u'scientificname': ['TEXT'], u'genus': ['TEXT', 'ATOM'], u'gbifdatasetid': ['ATOM'], u'eventdate': ['TEXT'], u'enddayofyear': ['NUMBER']}
 
-### Namespace: index-2014-02-05a (http://amazoniabiodiversity.vertnet-portal.appspot.com/ as of 2014-12-22)
-* http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-05a
-* https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2014-02-05a
-* Name: dwc
-* Date: 2014-03-26 11:26
-* Storage usage:     25560245
-* Storage limit:  10737418240
-* Original limit: 10737418240
-* Usage: 0.2%
-* Status: responsive
-* 2015-05-22. In use for Amazonian Biodiversity Portal. Removed resources up through NYBG in error. Needs repopulating.
-
-### Namespace: index-2014-02-06t
+### Namespace: index-2014-02-06t (INACTIVE: small, empty)
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-06t
 * https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2014-02-06t
 * Name: dwc
@@ -329,7 +330,7 @@ Schema: {u'haslifestage': ['ATOM'], u'family': ['TEXT', 'ATOM'], u'wasinvasive':
 * Status: responsive
 * 2015-05-22 Has documents, including NYBG. Ran index-clean. Removed 148565 documents. Search after shows "No documents meet these criteria."
 
-### Namespace: index-2014-02-06t2
+### Namespace: index-2014-02-06t2 (INACTIVE: small, empty)
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index-2014-02-06t2
 * https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index-2014-02-06t2
 * Name: dwc
@@ -341,8 +342,9 @@ Schema: {u'haslifestage': ['ATOM'], u'family': ['TEXT', 'ATOM'], u'wasinvasive':
 * Status: responsive
 * 2015-05-22 Has documents. Ran index-clean. Removed 10200 documents. Search after shows "No documents meet these criteria."
 * 2015-05-28 Loaded dwc2015 index schema with http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2014-02-06t2&index_name=dwc&gcs_path=vertnet-harvesting/data/2015-05-22/mvz_hild-1627c464-1106-4d3c-bf3e-033b3f9d0fcc/*&shard_count=10. Tested queries on the index and in the test portal. All functional.
+* 2016-10-21 Storage usage: 3368138691. Ran index-clean.
 
-### Namespace: index000001
+### Namespace: index000001  (INACTIVE: Shows as having one record 8352 bytes. Test before using.)
 * http://indexer.vertnet-portal.appspot.com/list-indexes?namespace=index000001
 * https://console.developers.google.com/project/vertnet-portal/appengine/search/index/dwc?namespace=index000001
 * Name: dwc
@@ -355,7 +357,9 @@ Schema: {u'haslifestage': ['ATOM'], u'family': ['TEXT', 'ATOM'], u'wasinvasive':
 * 2015-05-22 Has documents. Ran index-clean. Removed 8166827 documents. Search after does not complete.
 * 2015-05-28 Search does not complete. Loaded dwc2015 index schema with http://indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index000001&index_name=dwc&gcs_path=vertnet-harvesting/data/2015-05-22/harvesttest-9fbe6712-cf12-4c0f-9a73-f60967ebb485/*&shard_count=10 and the index loaded with the one record and is apparently functional.
 
-### Namespace: (None)
+### Namespace: (None) dwc_search (INACTIVE: small, empty)
+* http://indexer.vertnet-portal.appspot.com/list-indexes
+* https://console.cloud.google.com/appengine/search/index/dwc_search?project=vertnet-portal
 * Name: dwc_search
 * Date: 2014-03-26 11:26
 * Storage usage:    684574297
