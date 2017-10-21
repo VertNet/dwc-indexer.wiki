@@ -1,11 +1,17 @@
-Task Queue Status: http://dwc-indexer.vertnet-portal.appspot.com/mapreduce/status
+Task Queue Status: 
+http://dwc-indexer.vertnet-portal.appspot.com/mapreduce/status
 
 Indexing is part of the VertNet Data Mobilization Workflow (https://github.com/VertNet/toolkit/wiki/Mobilization-Steps).
 
-Before indexing, complete the post-harvest processing (https://github.com/VertNet/post-harvest-processor/wiki/Post-Harvest-Processing-Workflow).
+Before indexing, complete the post-harvest processing. 
+https://github.com/VertNet/post-harvest-processor/wiki/Post-Harvest-Processing-Workflow
 
 # Indexing
-Indexing loads post-harvest processed records into an AppEngine index, which is the data store for the VertNet portal, search API (https://github.com/VertNet/webapp/wiki/The-API-search-function) and download API (https://github.com/VertNet/webapp/wiki/The-API-download-function).
+Indexing loads post-harvest processed records into an AppEngine index, which is the data store for the VertNet portal, search API
+https://github.com/VertNet/webapp/wiki/The-API-search-function 
+
+and download API 
+https://github.com/VertNet/webapp/wiki/The-API-download-function
 
 Before indexing, make sure the code you are using is up to date:
 
@@ -44,13 +50,15 @@ Throughput quotas on Google App Engine limit the number of simultaneous jobs tha
 
 A specific resource can be indexed by adding the path to the harvested folder for the resource, the number of shards to use, the namespace for the resulting index, and the index_name as follows:
 
+```
 http://dwc-indexer.vertnet-portal.appspot.com/index-gcs-path?namespace=index-2013-08-08&index_name=dwc&bucket_name=vertnet-harvesting&files_list=processed/[icode]/[gbifdatasetid]/*&shard_count=10
+```
 
 The shard_count is no longer important to specify, the job figures it out how best to optimize. The time required to finish a job depends on how many shards are actually allocated, how intensive the indexing task is, and load on App Engine. The largest resources (MCZ with 909318 records) can take nearly 5 hours to index, while single shard jobs with around 10k records will usually finish within about 2 minutes.
 
 Multiple indexing jobs can be run simultaneously, but more than two jobs increases the risk of a search.indexDocument() quota limit of 15k documents per minute. If a quota limit is reached, the Dashboard Logs for the indexer version of the vertnet-portal application will show an error such as 
 
-```bash
+```
 Put #0 failed for doc ucmp/v/4492 (The API call search.IndexDocument() required more quota than is available.)
 ```
 
@@ -87,9 +95,7 @@ http://dwc-indexer.vertnet-portal.appspot.com/index-delete-dataset?gbifdatasetid
 ```
 One can monitor the data set deletion by watching the dwc-inder log at:
 
-```
 https://console.cloud.google.com/logs/viewer?project=vertnet-portal&minLogLevel=0&expandAll=false&resource=gae_app%2Fmodule_id%2Fdwc-indexer&key1=default&key2=prod&logName=projects%2Fvertnet-portal%2Flogs%2Fappengine.googleapis.com%252Frequest_log
-```
 
 ## Cleaning an index
 To remove all of the records from an index, the index-clean task must be enabled. It is disabled by default because it's effects are so dangerous. Although it costs nothing to clean an index (all operations are basic search operations), the time and cost to reload the index afterwards makes it better to only enable the task on purpose. To enable the index-clean task, uncomment it in the queue.yaml file so that it appears as follows:
