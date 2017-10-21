@@ -1,16 +1,17 @@
-Task Queue Status: 
+Task Queue Status:<br>
 http://dwc-indexer.vertnet-portal.appspot.com/mapreduce/status
 
-Indexing is part of the VertNet Data Mobilization Workflow (https://github.com/VertNet/toolkit/wiki/Mobilization-Steps).
+Indexing is part of the VertNet Data Mobilization Workflow.<br>
+https://github.com/VertNet/toolkit/wiki/Mobilization-Steps
 
-Before indexing, complete the post-harvest processing. 
+Before indexing, complete the post-harvest processing.<br>
 https://github.com/VertNet/post-harvest-processor/wiki/Post-Harvest-Processing-Workflow
 
 # Indexing
-Indexing loads post-harvest processed records into an AppEngine index, which is the data store for the VertNet portal, search API
+Indexing loads post-harvest processed records into an AppEngine index, which is the data store for the VertNet portal, search API<br>
 https://github.com/VertNet/webapp/wiki/The-API-search-function 
 
-and download API 
+and download API<br>
 https://github.com/VertNet/webapp/wiki/The-API-download-function
 
 Before indexing, make sure the code you are using is up to date:
@@ -63,13 +64,11 @@ Put #0 failed for doc ucmp/v/4492 (The API call search.IndexDocument() required 
 ```
 
 ### Monitoring the index job
-The following URL will show the status of the mapreduce tasks for the indexer application:
-
+The following URL will show the status of the mapreduce tasks for the indexer application:<br>
 http://dwc-indexer.vertnet-portal.appspot.com/mapreduce/status
 
 ### Monitoring the logs of the indexing job
-The indexing job can be monitored for errors by visiting the URL for the dwc-indexer version of the vertnet-portal application in Google Cloud Console at:
-
+The indexing job can be monitored for errors by visiting the URL for the dwc-indexer version of the vertnet-portal application in Google Cloud Console at:<br>
 https://console.cloud.google.com/logs/viewer?project=vertnet-portal&expandAll=false&logName=&resource=appengine.googleapis.com%2Fmodule_id%2Fdwc-indexer&minLogLevel=0&lastVisibleTimestampNanos=1469462123595287000
 
 The mapreduce status page for the job includes the parameters sent to the job (shard_count, processing_rate, resource, index_name, and namespace). It also shows the number of records processed as "mapper_calls" and the status of individual shards and the job as a whole.
@@ -81,10 +80,10 @@ Put #0 failed for doc centennial-museum/utep-vertebrates/081330e7-7974-41cb-9dde
 ### Searching the index
 As and after indexing occurs, queries can be made on the index to see if records are being added. To do so, in the Google Cloud App Engine Console, select Search, then enter the namespace for the index and click on "Refresh indexes", then select the index_name from the resulting list. 
 
-Index namespace page:
+Index namespace page:<br>
 https://console.cloud.google.com/appengine/search?project=vertnet-portal
 
-Specific index search page:
+Specific index search page:<br>
 https://console.cloud.google.com/appengine/search/index/dwc?namespace=index-2013-08-08&project=vertnet-portal
 
 ## Deleting a data set from an index
@@ -93,14 +92,13 @@ Deleting a data set does not delete an index, even if it is the last data set in
 ```
 http://dwc-indexer.vertnet-portal.appspot.com/index-delete-dataset?gbifdatasetid=[gbifdatasetid]&index_name=dwc&namespace=[namespace]
 ```
-One can monitor the data set deletion by watching the dwc-inder log at:
-
+One can monitor the data set deletion by watching the dwc-inder log at:<br>
 https://console.cloud.google.com/logs/viewer?project=vertnet-portal&minLogLevel=0&expandAll=false&resource=gae_app%2Fmodule_id%2Fdwc-indexer&key1=default&key2=prod&logName=projects%2Fvertnet-portal%2Flogs%2Fappengine.googleapis.com%252Frequest_log
 
 ## Cleaning an index
 To remove all of the records from an index, the index-clean task must be enabled. It is disabled by default because it's effects are so dangerous. Although it costs nothing to clean an index (all operations are basic search operations), the time and cost to reload the index afterwards makes it better to only enable the task on purpose. To enable the index-clean task, uncomment it in the queue.yaml file so that it appears as follows:
 
-```bash
+```
 # index-clean is dangerous - turn it on only if you really need to
 - name: index-clean
   rate: 35/s
@@ -114,17 +112,15 @@ To remove all of the records from an index, the index-clean task must be enabled
 
 Then redeploy the dwc-indexer version using gcloud as described above.
 
-After successful deployment the index-clean task should appear as enabled in the Google Cloud App Engine Console for Tasks:
-
+After successful deployment the index-clean task should appear as enabled in the Google Cloud App Engine Console for Tasks:<br>
 https://console.cloud.google.com/appengine/taskqueues?project=vertnet-portal&tab=PUSH
 
-At that point the task can be invoked to remove all of the records from an index by substituting the namespace of the index for [namepspace] in the following URL:
-
+At that point the task can be invoked to remove all of the records from an index by substituting the namespace of the index for [namepspace] in the following URL:<br>
 http://dwc-indexer.vertnet-portal.appspot.com/index-clean?index_name=dwc&namespace=[namespace]
 
 ## Using an index
 To set an application to use a particular index, edit appengine_config.py (https://github.com/VertNet/webapp/blob/master/appengine_config.py#L49) with the desired index name:
 
-```bash
+```
             return 'index-2014-02-06'
 ```
